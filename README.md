@@ -1,324 +1,205 @@
 # WDLE — Website Development Learning Ecosystem
 
-> **A complete, structured, practical learning platform for web development — built by the Software Development Cell, Department of Computer Science, Dev Sanskriti Vishwavidyalaya (DSVV), Haridwar.**
+An interactive, student-centered learning platform built as an internship deliverable for the **Department of Computer Science, Dev Sanskriti Vishwavidyalaya (DSVV)**.
+
+> **Vision:** *"Every student of the Department of Computer Science should be able to design, develop, and deploy a professional website."*
 >
-> *Vision: every student of the Department of Computer Science should be able to design, develop, and deploy a professional website.*
+> **Mission:** To transform beginners into confident website developers through structured learning paths, practical projects, clear documentation, continuous practice, and guided deployment.
 
 ---
 
-## Table of Contents
+## Problem statement
 
-- [What is WDLE?](#what-is-wdle)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Quick Start](#quick-start)
-- [Project Structure](#project-structure)
-- [Available Scripts](#available-scripts)
-- [Learning Content](#learning-content)
-- [Documentation](#documentation)
-- [Local Installation](#local-installation)
-- [Production Build](#production-build)
-- [Deployment](#deployment)
-- [Contributing](#contributing)
-- [License](#license)
-- [Credits and References](#credits-and-references)
-- [Disclaimer](#disclaimer)
+First-year computer science students typically encounter web development as scattered theory: disconnected HTML tags, CSS properties memorized without context, and JavaScript snippets with no path from "hello world" to a deployed website. Existing resources are either too advanced, too generic, or not aligned with a structured academic semester. Faculty members, meanwhile, lack a single, maintainable hub of teaching plans, question banks, project rubrics, and viva questions.
 
----
+WDLE closes this gap with one cohesive ecosystem that takes a complete beginner from **"what is the Internet?"** to **"my portfolio is live at my own URL"**, while giving faculty a parallel set of ready-to-use teaching resources.
 
-## What is WDLE?
+## Objectives
 
-WDLE is a free, open, browser-based learning ecosystem that takes Computer Science students from absolute beginner level to the ability to design, code, test, deploy, and present professional websites.
+1. Provide a **prerequisite-sequenced curriculum** of 14 modules, from web fundamentals to an introduction to React.
+2. Explain every concept in **beginner-first language**, supported by labelled visual diagrams before complexity is introduced.
+3. Reinforce learning through **practice exercises, weekly mini-projects, guided projects with rubrics, and MCQ assessments with explanations**.
+4. Teach **Git, GitHub, and real deployment** (GitHub Pages, Vercel, Netlify) as first-class skills, not afterthoughts.
+5. Give faculty **structured teaching plans, question banks, viva questions, and a transparent 100-point evaluation rubric**.
+6. Keep all content **original, accurate, verifiable and maintainable** by future student batches.
 
-The platform brings together a structured learning roadmap, a 20-chapter handbook, interactive tutorials, a projects library with rubrics, a daily practice lab, a templates library, a complete deployment handbook, a Git/GitHub guide, a curated resource hub, an assessment system with MCQ quizzes and viva questions, and a faculty teaching guide.
+## Target users
 
-It is designed as a reusable departmental learning resource for current and future batches.
+| Audience | What they get |
+|---|---|
+| First-year students (primary) | Handbook lessons, concept visuals, practice, projects, deployment guides |
+| Senior / intermediate students | Advanced projects, templates, React module, portfolio development |
+| Faculty members | Teaching plans, assessment resources, rubrics, academic-integrity guidance |
+| Future maintainers | Typed content layer + authoring guide (`docs/content-authoring.md`) |
 
-## Features
+## Main features
 
-- **Structured Learning Roadmap** with 14 modules (Internet fundamentals → HTML → CSS → Responsive → Flexbox → Grid → JavaScript → DOM → Forms → Git → GitHub → Deployment → Portfolio → React), each with objectives, prerequisites, topic lists, exercises, outcomes, common mistakes, knowledge-check questions, assignments, and completion checklists.
-- **20-Chapter Handbook** covering every layer of modern web development with concepts, code examples, practice tasks, common errors, best practices, industry notes, interview questions, revision summaries, and references.
-- **Interactive Tutorials** with code examples, copy-to-clipboard controls, knowledge check, and Previous/Next lesson navigation.
-- **Projects Library** with 11 projects across beginner, intermediate, and advanced levels, each with a 100-point rubric covering functionality, design, responsiveness, code quality, accessibility, and documentation. Plus viva questions and extension ideas.
-- **Practice Lab** with HTML, CSS, and JavaScript exercises (starter code, hints, reveal-when-ready solutions), plus 4 weekly mini-projects.
-- **Templates Library** with 7 fully documented starter templates including complete source code, customisation guides, accessibility notes, and deployment instructions.
-- **Complete Deployment Handbook** covering 22 sections from "what deployment means" through GitHub Pages, Vercel, Netlify, environment variables, custom domains, HTTPS, and troubleshooting.
-- **Git & GitHub Guide** with installation, branching, merging, pull requests, conflict resolution, .gitignore, README best practices, GitHub Pages, team collaboration workflow, and a practical assignment.
-- **Resource Hub** with HTML, CSS, JavaScript, Git, and tools references plus curated links to MDN, web.dev, React documentation, Vite, Vercel, Netlify, GitHub Docs, and more. Bookmarking supported.
-- **Assessment System** with multiple-choice quizzes (auto-scored with explanations), practical assignments, and topic-wise viva questions with answers.
-- **Faculty Teaching Guide** with proposed 12-week schedule, learning outcomes, classroom demonstration ideas, lab activities, assessment strategy, rubric usage, remedial learning recommendations, academic integrity, accessibility and inclusive teaching, and instructions for adding new content.
-- **About & Credits** pages documenting vision, audience, methodology, and acknowledging all external resources.
-- **Light/Dark Mode** with system-preference detection and toggle. Preference is saved to localStorage.
-- **Global Search** across modules, chapters, projects, exercises, templates, resources, and quizzes.
-- **Progress Tracking** for lessons, modules, exercises, quizzes, and bookmarks — all stored locally in the browser (no login required).
-- **Fully Responsive** — works on mobile (360px), tablet (768px), and desktop (1280px+).
-- **Accessible** — semantic HTML5, keyboard navigation, visible focus indicators, ARIA labels, WCAG AA color contrast.
+- **Curriculum explorer** — 14 required modules with difficulty, prerequisites, estimated hours, learning objectives, outcomes and resources; filterable by level and topic.
+- **Learning Handbook** — 26 full lessons following a consistent beginner pattern (meaning → why → how → visual → working code → common mistakes → practice → revision summary → references), with sidebar navigation, prev/next lesson flow and progress tracking.
+- **Concept Visuals Library** — 30 hand-built SVG infographics (client–server, box model, Flexbox axes, DOM tree, Git areas, deployment pipeline…) embedded inside lessons and browsable in a dedicated filterable gallery.
+- **Practice Center** — 16 exercises + 6 weekly mini-projects with hints, sample solutions, self-evaluation checklists and topic/difficulty filters.
+- **Assessment Center** — 12 assessments with 86 MCQs featuring answer selection, scoring, review of incorrect answers with explanations, and restart.
+- **Project Lab** — 11 guided projects (beginner → advanced), each with objective, problem statement, step-by-step plan, testing & accessibility checklists, starter code, submission requirements and a 100-point rubric.
+- **Templates Library** — 7 starter templates (portfolio, resume, event, business, startup, society, department event) with setup, customization, accessibility and deployment notes.
+- **Deployment Hub** — Git installation, GitHub setup, command reference, GitHub Pages / Vercel / Netlify walkthroughs, domains & DNS basics, troubleshooting.
+- **Resource Hub** — 5 cheat sheets, quick references, VS Code extension guide, a symptom→cause→check→fix debugging guide (12 entries), verified official links, keyboard shortcuts.
+- **Faculty Resources** — module teaching plans, viva questions, evaluation rubric and academic-integrity guidance.
+- **Dashboard & progress** — lessons, exercises, quizzes and saved projects tracked in `localStorage`, with reset controls.
+- **Search** — lightweight client-side search across lessons, modules, projects, exercises and resources.
 
-## Tech Stack
+## Technology stack
 
-- **React 18** — UI library
-- **Vite 5** — build tool and dev server
-- **JavaScript ES6+** — no TypeScript
-- **React Router 6** — client-side routing
-- **Lucide React** — consistent icons
-- **localStorage** — progress tracking, bookmarks, theme preference
-- **CSS3** — modular stylesheets, CSS custom properties, no CSS-in-JS
+| Layer | Choice |
+|---|---|
+| Framework | Next.js 16 (App Router) + React 19 + TypeScript |
+| Styling | Tailwind CSS 4 with design tokens (`@theme` in `globals.css`), shadcn/ui primitives |
+| Icons / visuals | Lucide React icons + hand-authored SVG infographic components |
+| State | React hooks; progress persisted in `localStorage` (no login required) |
+| Content | Typed TypeScript data files in `src/content/` (no CMS needed) |
+| Database | Prisma is present from the project scaffold but **not used** by WDLE — all educational content is local and all progress is client-side |
+| Quality | ESLint 9, `next build` production checks |
 
-## Quick Start
+## Architecture overview
 
-```bash
-# Clone the repository
-git clone https://github.com/your-username/wdle.git
-cd wdle
-
-# Install dependencies
-npm install
-
-# Start the development server
-npm run dev
-```
-
-The site will be available at http://localhost:5173/
-
-## Project Structure
+WDLE is a **single-route hash-based SPA** inside Next.js: the app renders views by hash (`#curriculum`, `#lesson/<moduleId>/<lessonId>`, `#visuals`, …), which keeps deep links and the browser back button working while allowing static-friendly hosting.
 
 ```
-wdle/
+Browser
+  └─ app/page.tsx (router: VIEWS set + hash sync + progress hook)
+       ├─ Navbar / Footer (logo, navigation, mobile menu)
+       ├─ Views (src/components/wdle/views/*)
+       │    Home · Curriculum · ModuleDetail · Handbook · VisualsLibrary
+       │    Practice · Assessments · Projects · Templates · Deployment
+       │    Resources · Faculty · Dashboard · Search · NotFound
+       ├─ BlockRenderer (13 lesson block types, incl. infographic embedding)
+       ├─ QuizRunner (MCQ navigation, scoring, review)
+       └─ Content layer (src/content/* — typed data only)
+            curriculum · modules · projects · templates · practice
+            assessments · resources · faculty
+```
+
+Key design decisions:
+
+- **Content/UI separation** — every lesson, project, quiz and cheat sheet lives in `src/content/` as typed data; UI components only render it. New content requires zero component changes.
+- **13-type block system** — lessons are arrays of blocks (`text`, `code`, `infographic`, `callout`, `steps`, `mistakes`, `practice`, `summary`, `references`, …) rendered by one `BlockRenderer`.
+- **Progress without accounts** — `useProgress()` persists to `localStorage` (SSR-safe); nothing requires a backend, so the whole platform can run locally or as a static deployment.
+
+## Folder structure
+
+```
 ├── public/
-│   ├── assets/
-│   │   └── dsvv-logo/
-│   │       └── dsvv-logo.svg    # Placeholder logo - replace with official DSVV logo
-│   └── favicon.svg
+│   └── dsvv-logo.png          # DSVV/SDC institutional logo (navbar, footer, favicon)
+├── docs/
+│   ├── content-authoring.md   # how to add/update lessons, projects, quizzes, visuals
+│   ├── architecture.md        # technical deep-dive
+│   └── deployment-guide.md    # how to deploy the WDLE platform itself
 ├── src/
-│   ├── components/              # Reusable UI components
-│   │   ├── Badge.jsx
-│   │   ├── Breadcrumb.jsx
-│   │   ├── CodeBlock.jsx
-│   │   ├── Footer.jsx
-│   │   ├── Navbar.jsx
-│   │   ├── ProgressBar.jsx
-│   │   └── ScrollToTop.jsx
-│   ├── contexts/
-│   │   └── ThemeContext.jsx     # Dark/light mode context
-│   ├── data/                    # Learning content data modules
-│   │   ├── modules.js           # 14 roadmap modules
-│   │   ├── lessons.js           # 20 handbook chapters
-│   │   ├── projects.js          # 11 projects
-│   │   ├── exercises.js         # Practice exercises + weekly mini-projects
-│   │   ├── templates.js         # 7 starter templates
-│   │   ├── quizzes.js           # MCQ question bank
-│   │   └── resources.js         # Resource hub entries
-│   ├── hooks/
-│   │   └── useProgress.jsx      # LocalStorage-backed progress hook
-│   ├── layouts/
-│   │   └── Layout.jsx           # Navbar + Footer wrapper
-│   ├── pages/                   # Route pages
-│   │   ├── Home/
-│   │   ├── Roadmap/             # Roadmap + ModuleDetail
-│   │   ├── Handbook/            # Handbook + ChapterDetail
-│   │   ├── Learn/               # Learn + LessonDetail
-│   │   ├── Projects/            # Projects + ProjectDetail
-│   │   ├── Practice/            # Practice + ExerciseDetail
-│   │   ├── Templates/           # Templates + TemplateDetail
-│   │   ├── Deployment/
-│   │   ├── GitHubGuide/
-│   │   ├── Resources/           # Resources + ResourceDetail
-│   │   ├── Assessments/         # Assessments + QuizRunner
-│   │   ├── FacultyGuide/
-│   │   ├── About/               # About + Credits
-│   │   ├── NotFound.jsx
-│   │   └── SearchResults.jsx
-│   ├── styles/                  # CSS
-│   │   ├── global.css
-│   │   ├── components.css
-│   │   ├── home.css
-│   │   ├── page-details.css
-│   │   └── page-lists.css
-│   ├── utils/
-│   │   └── search.js            # Unified search across all content
-│   ├── App.jsx                  # Route definitions
-│   └── main.jsx                 # Entry point
-├── docs/                        # Markdown documentation
-│   ├── WEBSITE_HANDBOOK.md
-│   ├── LEARNING_ROADMAP.md
-│   ├── FACULTY_GUIDE.md
-│   ├── PRACTICE_WORKBOOK.md
-│   ├── DEPLOYMENT_HANDBOOK.md
-│   ├── GIT_GITHUB_GUIDE.md
-│   ├── CHEAT_SHEETS.md
-│   └── QUICK_REFERENCE.md
-├── index.html
-├── package.json
-├── vite.config.js
-├── LICENSE
-├── CONTRIBUTING.md
-├── CHANGELOG.md
-└── README.md
+│   ├── app/
+│   │   ├── layout.tsx         # root layout, metadata, favicon
+│   │   ├── page.tsx           # hash router + view switch + progress wiring
+│   │   ├── globals.css        # design tokens (@theme), scrollbar, code colors
+│   │   └── icon.png           # favicon
+│   ├── components/
+│   │   ├── ui/                # shadcn/ui primitives
+│   │   └── wdle/
+│   │       ├── Logo.tsx       # logo + wordmark
+│   │       ├── Navbar.tsx     # sticky nav, mobile menu, skip link
+│   │       ├── Footer.tsx
+│   │       ├── BlockRenderer.tsx
+│   │       ├── CodeBlock.tsx  # syntax highlight + copy button
+│   │       ├── QuizRunner.tsx
+│   │       ├── infographics/  # 30 SVG diagram components + registry
+│   │       └── views/         # all page views
+│   ├── content/               # typed educational data (edit here to change content)
+│   │   ├── curriculum.ts  modules-1-3.ts  modules-4-6.ts  modules-7-9.ts
+│   │   ├── modules-10-14.ts  types.ts
+│   │   ├── projects.ts  templates.ts  practice.ts
+│   │   ├── assessments.ts  resources.ts  faculty.ts
+│   └── hooks/
+│       ├── use-progress.ts    # localStorage progress engine
+│       └── use-toast.ts
+└── package.json
 ```
 
-## Available Scripts
-
-| Command | Description |
-|---------|-------------|
-| `npm install` | Install all dependencies |
-| `npm run dev` | Start the Vite dev server at http://localhost:5173 |
-| `npm run build` | Build the production version into `dist/` |
-| `npm run preview` | Preview the production build locally |
-
-## Learning Content
-
-The complete learning content is delivered through the website itself, but is also available as Markdown documentation in the `/docs` folder for offline reference and version control:
-
-| Document | Content |
-|----------|---------|
-| [WEBSITE_HANDBOOK.md](docs/WEBSITE_HANDBOOK.md) | 20 chapters covering every layer of web development |
-| [LEARNING_ROADMAP.md](docs/LEARNING_ROADMAP.md) | Complete 14-module learning roadmap |
-| [FACULTY_GUIDE.md](docs/FACULTY_GUIDE.md) | Faculty teaching guide with proposed 12-week schedule |
-| [PRACTICE_WORKBOOK.md](docs/PRACTICE_WORKBOOK.md) | Student practice workbook with HTML, CSS, JS exercises |
-| [DEPLOYMENT_HANDBOOK.md](docs/DEPLOYMENT_HANDBOOK.md) | 22-section deployment guide |
-| [GIT_GITHUB_GUIDE.md](docs/GIT_GITHUB_GUIDE.md) | Complete Git and GitHub guide |
-| [CHEAT_SHEETS.md](docs/CHEAT_SHEETS.md) | Quick reference cheat sheets |
-| [QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) | One-page quick reference guides |
-
-## Documentation
-
-See the `/docs` folder for the complete documentation suite. The documentation is maintained as Markdown files for version control, code review, and long-term maintenance.
-
-## Local Installation
+## Getting started
 
 ### Prerequisites
 
-- **Node.js 18+** (recommend 20 LTS) — download from https://nodejs.org/
-- **npm 9+** — comes with Node.js
-- **Git** — download from https://git-scm.com/
-- **A code editor** — recommend [Visual Studio Code](https://code.visualstudio.com/)
+- Node.js 20+ (or Bun 1.1+)
 
-### Steps
+### Installation
 
 ```bash
-# 1. Clone the repository (replace with the actual repo URL once published)
-git clone https://github.com/your-username/wdle.git
-cd wdle
-
-# 2. Install dependencies
-npm install
-
-# 3. Start the development server
-npm run dev
+bun install        # or: npm install
 ```
 
-Open http://localhost:5173 in your browser.
-
-### Verifying Installation
-
-After installation, verify:
-
-1. The dev server is running on http://localhost:5173
-2. The home page loads with the hero, learning journey, features, projects, and resource highlights sections
-3. Navigation works (Roadmap, Handbook, Learn, Projects, Practice, Templates, Deployment, Resources, Assessments, About)
-4. Theme toggle (sun/moon icon in navbar) switches between light and dark mode
-5. The search overlay opens with the search icon
-6. Module/lesson completion buttons save progress (refresh to verify)
-
-## Production Build
+### Local development
 
 ```bash
-# Build the production version
-npm run build
-
-# The build output is in /dist
-# Preview locally before deploying:
-npm run preview
+bun run dev        # or: npm run dev  → http://localhost:3000
 ```
 
-The build outputs to `/dist`. The build is configured with manual chunks for vendor code splitting (React, React Router, Lucide icons in separate chunks).
+### Production build
 
-## Deployment
+```bash
+bun run build      # or: npm run build
+bun run start      # serves the standalone production build
+```
 
-WDLE is a static site — deploy the `dist/` folder to any static host.
+### Lint
 
-### Option 1: Vercel (recommended for Vite projects)
+```bash
+bun run lint       # or: npm run lint
+```
 
-1. Push your repository to GitHub
-2. Visit https://vercel.com/new
-3. Import the repository
-4. Vercel auto-detects Vite. Defaults:
-   - Build command: `npm run build`
-   - Output directory: `dist`
-   - Install command: `npm install`
-5. Click **Deploy**
+> The scaffold's database scripts (`bun run db:*`) exist but are not needed — WDLE stores no server-side data.
 
-### Option 2: Netlify
+## Deployment (of the WDLE platform itself)
 
-1. Push to GitHub
-2. Visit https://app.netlify.com/start
-3. Connect your repository
-4. Configure:
-   - Build command: `npm run build`
-   - Publish directory: `dist`
-5. Click **Deploy site**
+The app builds to a standalone Next.js server and can be deployed to any Node-capable host. See **`docs/deployment-guide.md`** for step-by-step instructions for Vercel, Netlify and a self-hosted Node server. Because all content and progress are client-side, no database or environment variables are required.
 
-### Option 3: GitHub Pages
+## Content contribution guidelines
 
-1. Build: `npm run build`
-2. Push the contents of `dist/` to a `gh-pages` branch, or use the GitHub Pages source setting pointing at `/docs` (after copying build output there)
-3. Configure repository: Settings → Pages → Source: main branch, /root folder
+All educational content lives in `src/content/` as typed TypeScript data. To add or update modules, lessons, projects, assessments, templates or resources, follow **`docs/content-authoring.md`** — it documents the data shapes, the 13 lesson block types, how to embed infographics, and the review checklist that keeps content beginner-friendly and factually safe.
 
-See [docs/DEPLOYMENT_HANDBOOK.md](docs/DEPLOYMENT_HANDBOOK.md) for the complete guide with troubleshooting.
+Ground rules for contributors (enforced by review):
 
-## Contributing
+1. Write original explanations; never copy paragraphs from documentation sites.
+2. Verify technical facts against official references (MDN, Git docs, GitHub Docs, React docs).
+3. Do not fabricate statistics, testimonials, approvals or endorsements.
+4. Keep code examples runnable and internally consistent.
+5. Include a `references` block on lessons so claims can be checked.
+6. Maintain the beginner-first pattern: explain **why** before **how** before **code**.
 
-WDLE welcomes contributions from students, faculty, and the broader community. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
+## Project limitations (honest scope)
 
-Quick start for contributors:
+- **Progress is per-browser.** Learning progress lives in `localStorage` and is *not* synchronized across devices or users. It is a study aid, not an official academic record.
+- **No backend.** There is no login, no server-side grading and no database; quiz scores and completions are calculated locally.
+- **No live code execution.** Code examples are copy-to-clipboard with local execution instructions — there is no sandboxed in-browser runner.
+- **Platform UIs change.** Deployment-hub screenshots-in-words may drift from Vercel/Netlify/GitHub dashboards; the guides link to official docs and say so explicitly.
+- **Local scores are not exam results.** Assessment results are practice feedback, not officially recorded marks.
 
-1. Fork the repository
-2. Create a feature branch: `git switch -c feature/your-feature`
-3. Make changes following the existing patterns
-4. Run `npm run build` to verify the build passes
-5. Commit with a Conventional Commits message: `feat: add new module on TypeScript`
-6. Push to your fork
-7. Open a pull request
+## Future enhancements
 
-### Ways to contribute
+- Optional cloud sync of progress (with proper authentication) for multi-device continuity.
+- Sandboxed in-browser code playground for exercises.
+- Dark theme toggle (design tokens already centralized to make this straightforward).
+- Faculty content-management UI for question banks and rubrics.
+- Per-cohort analytics for faculty (opt-in, aggregated).
 
-- **Add a new module** to `src/data/modules.js` following the existing shape
-- **Add a new chapter** to `src/data/lessons.js`
-- **Add a new project** to `src/data/projects.js` with a full 100-point rubric
-- **Add new exercises** to `src/data/exercises.js`
-- **Add new quiz questions** to `src/data/quizzes.js`
-- **Add new templates** to `src/data/templates.js`
-- **Add new resources** to `src/data/resources.js`
-- **Fix typos and content errors** (the easiest way to start)
-- **Improve accessibility** — run Lighthouse and fix issues
-- **Translate content** to Hindi or other regional languages
+## Educational references
+
+Content is verified against primary documentation only:
+
+- [MDN Web Docs](https://developer.mozilla.org/)
+- [WHATWG HTML Standard](https://html.spec.whatwg.org/)
+- [JavaScript.info](https://javascript.info/)
+- [Pro Git book](https://git-scm.com/book) and [Git documentation](https://git-scm.com/docs)
+- [GitHub Docs](https://docs.github.com/)
+- [React documentation](https://react.dev/)
+- [Vercel documentation](https://vercel.com/docs) · [Netlify documentation](https://docs.netlify.com/)
+- [web.dev](https://web.dev/) by Google
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for the full text.
-
-This project is intended for educational use within the Department of Computer Science at DSVV and the broader learning community. The original content is freely usable; third-party trademarks (React, Vite, GitHub, Vercel, Netlify, etc.) belong to their respective owners.
-
-## Credits and References
-
-See [About → Credits & References](https://your-deployment-url/about/credits) on the live site, or the in-app Credits page.
-
-Major sources of curated content:
-- [MDN Web Docs](https://developer.mozilla.org/)
-- [web.dev](https://web.dev/)
-- [W3C](https://www.w3.org/)
-- [React documentation](https://react.dev/)
-- [Vite documentation](https://vite.dev/guide/)
-- [Git documentation](https://git-scm.com/doc)
-- [GitHub Docs](https://docs.github.com/)
-- [Visual Studio Code documentation](https://code.visualstudio.com/docs)
-- [Vercel documentation](https://vercel.com/docs)
-- [Netlify documentation](https://docs.netlify.com/)
-
-## Disclaimer
-
-WDLE is a student-led educational resource built by the Software Development Cell of the Department of Computer Science, Dev Sanskriti Vishwavidyalaya. It is **not** an officially launched institutional product of DSVV. The official DSVV website is https://www.dsvv.ac.in/.
-
-The DSVV logo asset included in this repository is a placeholder. The official institutional emblem should be obtained from the official source subject to appropriate usage permissions.
-
-All content is curated from publicly available official documentation and is intended for non-commercial educational use.
+Built as an academic internship deliverable for the Department of Computer Science, DSVV. Educational content and code are intended for departmental teaching use; platform UI may be reused by future batches with attribution. External links are provided for reference and remain the property of their respective authors.

@@ -1,0 +1,1106 @@
+{
+  "assessments": [
+    {
+      "id": "quiz-fundamentals",
+      "title": "Internet & Web Fundamentals",
+      "topic": "Web Fundamentals",
+      "difficulty": "Beginner",
+      "minutes": 10,
+      "marks": 8,
+      "objectives": [
+        "Check understanding of client-server, DNS, HTTP and static/dynamic concepts"
+      ],
+      "questions": [
+        {
+          "q": "What is the difference between the Internet and the World Wide Web?",
+          "options": [
+            "They are exactly the same thing",
+            "The Internet is the hardware network; the web is a service of linked pages on it",
+            "The web is hardware; the Internet is software",
+            "The web only works on phones"
+          ],
+          "answer": 1,
+          "explanation": "The Internet is the physical network; the WWW is one service (pages via HTTP) that runs on it."
+        },
+        {
+          "q": "In client–server terms, your browser is the ___",
+          "options": [
+            "Server",
+            "Client",
+            "Database",
+            "Firewall"
+          ],
+          "answer": 1,
+          "explanation": "The browser (client) makes requests; the server responds."
+        },
+        {
+          "q": "What does DNS do?",
+          "options": [
+            "Encrypts traffic",
+            "Translates domain names into IP addresses",
+            "Stores website files",
+            "Renders CSS"
+          ],
+          "answer": 1,
+          "explanation": "DNS is the phone book: names → numbers."
+        },
+        {
+          "q": "Which status code means 'Not Found'?",
+          "options": [
+            "200",
+            "301",
+            "404",
+            "500"
+          ],
+          "answer": 2,
+          "explanation": "404 = the resource doesn't exist at that path. 200 = OK, 500 = server error."
+        },
+        {
+          "q": "HTTPS differs from HTTP because it…",
+          "options": [
+            "Is faster",
+            "Encrypts the communication",
+            "Uses a different port for images",
+            "Works without a server"
+          ],
+          "answer": 1,
+          "explanation": "HTTPS = HTTP + TLS encryption."
+        },
+        {
+          "q": "A static website is one where…",
+          "options": [
+            "Every visitor gets the same pre-built files",
+            "Pages are generated per request",
+            "It never changes",
+            "It has no images"
+          ],
+          "answer": 0,
+          "explanation": "Static = same files for everyone; dynamic = generated per request."
+        },
+        {
+          "q": "Which part of a URL is the path?",
+          "options": [
+            "https://",
+            "www.dsvv.ac.in",
+            "/admissions",
+            "the browser tab"
+          ],
+          "answer": 2,
+          "explanation": "Protocol + domain + path: /admissions says which resource."
+        },
+        {
+          "q": "Frontend development primarily happens…",
+          "options": [
+            "On the server",
+            "In the user's browser",
+            "In the database",
+            "In the router"
+          ],
+          "answer": 1,
+          "explanation": "Frontend = HTML/CSS/JS running in the browser."
+        }
+      ]
+    },
+    {
+      "id": "quiz-html",
+      "title": "HTML5 Essentials",
+      "topic": "HTML",
+      "difficulty": "Beginner",
+      "minutes": 12,
+      "marks": 8,
+      "objectives": [
+        "Validate document structure, semantics, forms and accessibility knowledge"
+      ],
+      "questions": [
+        {
+          "q": "Which element contains meta tags and the page title?",
+          "options": [
+            "<body>",
+            "<head>",
+            "<main>",
+            "<footer>"
+          ],
+          "answer": 1,
+          "explanation": "<head> holds information about the page; <body> holds visible content."
+        },
+        {
+          "q": "How many <h1> elements should a typical page have?",
+          "options": [
+            "As many as sections",
+            "One",
+            "Three for SEO",
+            "None"
+          ],
+          "answer": 1,
+          "explanation": "One h1; other levels follow in order."
+        },
+        {
+          "q": "What does the alt attribute do?",
+          "options": [
+            "Styles the image",
+            "Describes the image for screen readers and failed loads",
+            "Links the image",
+            "Compresses the image"
+          ],
+          "answer": 1,
+          "explanation": "Alt text conveys the image's information when it can't be seen."
+        },
+        {
+          "q": "Which is the correct way to connect CSS?",
+          "options": [
+            "<style src=\"style.css\">",
+            "<link rel=\"stylesheet\" href=\"style.css\">",
+            "<css href=\"style.css\">",
+            "<script src=\"style.css\">"
+          ],
+          "answer": 1,
+          "explanation": "<link rel=\"stylesheet\"> is the standard connection."
+        },
+        {
+          "q": "Which element is most semantic for a page's menu?",
+          "options": [
+            "<div class=\"menu\">",
+            "<nav>",
+            "<span>",
+            "<section>"
+          ],
+          "answer": 1,
+          "explanation": "<nav> marks major navigation for users and assistive tech."
+        },
+        {
+          "q": "For an input to be submitted with data it needs…",
+          "options": [
+            "A class",
+            "A name attribute",
+            "An id only",
+            "A style"
+          ],
+          "answer": 1,
+          "explanation": "Without name, the browser doesn't know what to call the field's value."
+        },
+        {
+          "q": "Which input type shows a mobile email keyboard and validates format?",
+          "options": [
+            "type=text",
+            "type=email",
+            "type=mail",
+            "type=address"
+          ],
+          "answer": 1,
+          "explanation": "type=email brings native validation + right keyboard."
+        },
+        {
+          "q": "What is wrong with <img src=\"Images/pic.jpg\"> when the folder is images/?",
+          "options": [
+            "Nothing",
+            "Case mismatch — it 404s on servers",
+            "Images must be PNG",
+            "src must be absolute"
+          ],
+          "answer": 1,
+          "explanation": "Servers are case-sensitive; local machines often are not."
+        }
+      ]
+    },
+    {
+      "id": "quiz-css",
+      "title": "CSS3 Core",
+      "topic": "CSS",
+      "difficulty": "Beginner",
+      "minutes": 12,
+      "marks": 8,
+      "objectives": [
+        "Check selectors, box model, specificity and units understanding"
+      ],
+      "questions": [
+        {
+          "q": "In the box model, what sits directly outside the border?",
+          "options": [
+            "Padding",
+            "Margin",
+            "Content",
+            "Outline"
+          ],
+          "answer": 1,
+          "explanation": "Content → padding → border → margin, going outward."
+        },
+        {
+          "q": "box-sizing: border-box means width includes…",
+          "options": [
+            "Only content",
+            "Content + padding + border",
+            "Content + margin",
+            "Everything including margin"
+          ],
+          "answer": 1,
+          "explanation": "border-box makes width the full visible box (padding + border included)."
+        },
+        {
+          "q": "Which selector is most specific?",
+          "options": [
+            "p",
+            ".intro",
+            "#header",
+            "nav a"
+          ],
+          "answer": 2,
+          "explanation": "ID > class > element in specificity."
+        },
+        {
+          "q": "Which unit scales with the user's root font size?",
+          "options": [
+            "px",
+            "rem",
+            "vh",
+            "pt"
+          ],
+          "answer": 1,
+          "explanation": "rem = relative to root em; respects user font preferences."
+        },
+        {
+          "q": "margin: 0 auto centers an element when it has…",
+          "options": [
+            "display:inline",
+            "A defined width/max-width",
+            "position:absolute",
+            "float:left"
+          ],
+          "answer": 1,
+          "explanation": "Auto margins need a constrained width to distribute."
+        },
+        {
+          "q": "What does :hover select?",
+          "options": [
+            "Visited links",
+            "The element under the pointer",
+            "Focused inputs",
+            "First children"
+          ],
+          "answer": 1,
+          "explanation": ":hover applies while the pointer is over the element."
+        },
+        {
+          "q": "Which CSS rule wins: #top { color: red } vs .box { color: blue } on the same element?",
+          "options": [
+            ".box (classes are stronger)",
+            "#top (ID is more specific)",
+            "Whichever is later",
+            "Neither"
+          ],
+          "answer": 1,
+          "explanation": "ID specificity beats class regardless of order."
+        },
+        {
+          "q": "External CSS is preferred because it…",
+          "options": [
+            "Loads faster than inline",
+            "Is reusable across pages and keeps HTML clean",
+            "Cannot be overridden",
+            "Avoids the cascade"
+          ],
+          "answer": 1,
+          "explanation": "One stylesheet, many pages — the maintainable default."
+        }
+      ]
+    },
+    {
+      "id": "quiz-responsive",
+      "title": "Responsive Design",
+      "topic": "Responsive",
+      "difficulty": "Beginner",
+      "minutes": 8,
+      "marks": 6,
+      "objectives": [
+        "Verify mobile-first thinking and media query syntax"
+      ],
+      "questions": [
+        {
+          "q": "Mobile-first means…",
+          "options": [
+            "Design desktop, shrink later",
+            "Write base styles for small screens, add min-width enhancements",
+            "Only build for phones",
+            "Use maximum-width queries"
+          ],
+          "answer": 1,
+          "explanation": "Base = mobile; @media (min-width) adds larger-screen upgrades."
+        },
+        {
+          "q": "The viewport meta tag…",
+          "options": [
+            "Is optional decoration",
+            "Tells phones to use their real screen width",
+            "Zooms the page",
+            "Sets the favicon"
+          ],
+          "answer": 1,
+          "explanation": "Without it, phones render at ~980px and zoom out."
+        },
+        {
+          "q": "img { max-width: 100%; height: auto } makes images…",
+          "options": [
+            "Full screen always",
+            "Shrink within their container keeping ratio",
+            "Crop to squares",
+            "Load faster"
+          ],
+          "answer": 1,
+          "explanation": "Fluid images that never overflow."
+        },
+        {
+          "q": "Which breakpoint set suits most student projects?",
+          "options": [
+            "1px / 2px / 3px",
+            "640 / 768 / 1024 / 1280",
+            "Only 1920",
+            "Random values"
+          ],
+          "answer": 1,
+          "explanation": "These cover phone/tablet/laptop/desktop sensibly."
+        },
+        {
+          "q": "Horizontal scrolling on phones is usually caused by…",
+          "options": [
+            "Media queries",
+            "Fixed widths larger than the viewport",
+            "Semantic HTML",
+            "CSS variables"
+          ],
+          "answer": 1,
+          "explanation": "Fixed widths overflow small screens — use max-width/%."
+        },
+        {
+          "q": "aria-expanded on a hamburger button tells…",
+          "options": [
+            "The browser to animate",
+            "Assistive tech whether the menu is open",
+            "Google to index",
+            "CSS to toggle"
+          ],
+          "answer": 1,
+          "explanation": "It communicates the menu's state to screen readers."
+        }
+      ]
+    },
+    {
+      "id": "quiz-flexbox",
+      "title": "Flexbox",
+      "topic": "Flexbox",
+      "difficulty": "Beginner",
+      "minutes": 8,
+      "marks": 6,
+      "objectives": [
+        "Confirm axis alignment understanding"
+      ],
+      "questions": [
+        {
+          "q": "justify-content aligns items along…",
+          "options": [
+            "The cross axis",
+            "The main axis",
+            "The z-axis",
+            "The grid"
+          ],
+          "answer": 1,
+          "explanation": "Main axis = the direction items flow; align-items handles cross axis."
+        },
+        {
+          "q": "display:flex with flex-direction:column makes the main axis…",
+          "options": [
+            "Horizontal",
+            "Vertical",
+            "Diagonal",
+            "Invisible"
+          ],
+          "answer": 1,
+          "explanation": "Column stacks items; the main axis becomes vertical."
+        },
+        {
+          "q": "Which creates space BETWEEN flex items?",
+          "options": [
+            "margin: auto on container",
+            "gap",
+            "padding: between",
+            "space: 10px"
+          ],
+          "answer": 1,
+          "explanation": "gap is the modern, clean spacing tool."
+        },
+        {
+          "q": "flex-wrap: wrap does what?",
+          "options": [
+            "Wraps text",
+            "Lets items flow to a new line instead of shrinking forever",
+            "Hides overflow",
+            "Reverses order"
+          ],
+          "answer": 1,
+          "explanation": "Items move to the next line when out of room."
+        },
+        {
+          "q": "Perfect centering both axes needs…",
+          "options": [
+            "text-align + padding",
+            "align-items:center + justify-content:center",
+            "float + clear",
+            "absolute only"
+          ],
+          "answer": 1,
+          "explanation": "One line each — the classic flex centering pair."
+        },
+        {
+          "q": "flex: 1 on an item means it…",
+          "options": [
+            "Is fixed size",
+            "Grows to absorb free space",
+            "Hides when small",
+            "Becomes a grid"
+          ],
+          "answer": 1,
+          "explanation": "flex-grow:1 absorbs leftover space."
+        }
+      ]
+    },
+    {
+      "id": "quiz-grid",
+      "title": "CSS Grid",
+      "topic": "Grid",
+      "difficulty": "Intermediate",
+      "minutes": 8,
+      "marks": 6,
+      "objectives": [
+        "Verify grid template, auto-fit and areas knowledge"
+      ],
+      "questions": [
+        {
+          "q": "Grid differs from Flexbox because Grid is…",
+          "options": [
+            "One-dimensional",
+            "Two-dimensional (rows AND columns)",
+            "Only for images",
+            "JavaScript-based"
+          ],
+          "answer": 1,
+          "explanation": "Grid = 2D structure; Flexbox = 1D flow."
+        },
+        {
+          "q": "repeat(auto-fit, minmax(260px, 1fr)) creates…",
+          "options": [
+            "Exactly 3 columns",
+            "As many ≥260px columns as fit, sharing space equally",
+            "One column",
+            "A flexbox"
+          ],
+          "answer": 1,
+          "explanation": "The famous responsive one-liner."
+        },
+        {
+          "q": "grid-template-areas lets you…",
+          "options": [
+            "Name and map regions like a picture of the layout",
+            "Animate grids",
+            "Sort items",
+            "Set colors"
+          ],
+          "answer": 0,
+          "explanation": "You draw the layout with quoted names."
+        },
+        {
+          "q": "1fr means…",
+          "options": [
+            "1 pixel",
+            "One fraction of the free space",
+            "1 font unit",
+            "Fixed"
+          ],
+          "answer": 1,
+          "explanation": "fr = fraction unit of available space."
+        },
+        {
+          "q": "gap: 16px on a grid affects…",
+          "options": [
+            "Only rows",
+            "Only columns",
+            "Both rows and columns",
+            "Margins outside"
+          ],
+          "answer": 2,
+          "explanation": "gap is shorthand for row-gap and column-gap."
+        },
+        {
+          "q": "To make an item span 2 columns you use…",
+          "options": [
+            "grid-column: span 2",
+            "colspan=2",
+            "width: 2x",
+            "span: 2"
+          ],
+          "answer": 0,
+          "explanation": "grid-column: span 2 is the correct property."
+        }
+      ]
+    },
+    {
+      "id": "quiz-js",
+      "title": "JavaScript Fundamentals",
+      "topic": "JavaScript",
+      "difficulty": "Intermediate",
+      "minutes": 15,
+      "marks": 10,
+      "objectives": [
+        "Test variables, types, functions, arrays and equality"
+      ],
+      "questions": [
+        {
+          "q": "Which declaration should be your default?",
+          "options": [
+            "var",
+            "let",
+            "const",
+            "static"
+          ],
+          "answer": 2,
+          "explanation": "const by default; let only when reassigning."
+        },
+        {
+          "q": "typeof [1, 2, 3] returns…",
+          "options": [
+            "\"array\"",
+            "\"object\"",
+            "\"list\"",
+            "undefined"
+          ],
+          "answer": 1,
+          "explanation": "Arrays are objects in JavaScript — a classic interview point."
+        },
+        {
+          "q": "\"5\" === 5 evaluates to…",
+          "options": [
+            "true",
+            "false",
+            "Error",
+            "Depends"
+          ],
+          "answer": 1,
+          "explanation": "Strict equality requires the same type; string ≠ number."
+        },
+        {
+          "q": "marks.filter(m => m > 70) returns…",
+          "options": [
+            "The first match",
+            "A new array of all matches",
+            "true/false",
+            "The index"
+          ],
+          "answer": 1,
+          "explanation": "filter returns a new array; find returns the first match."
+        },
+        {
+          "q": "What does the console print? const x = 10; { let x = 20; console.log(x); }",
+          "options": [
+            "10",
+            "20",
+            "Error",
+            "undefined"
+          ],
+          "answer": 1,
+          "explanation": "Block-scoped let shadows the outer x inside the block."
+        },
+        {
+          "q": "const arr = [1,2,3]; arr.push(4); — does this work with const?",
+          "options": [
+            "Yes — const bans reassignment, not mutation",
+            "No — arrays are frozen",
+            "Only in strict mode",
+            "It throws TypeError"
+          ],
+          "answer": 0,
+          "explanation": "const locks the binding, not the contents."
+        },
+        {
+          "q": "A function with no return statement returns…",
+          "options": [
+            "null",
+            "undefined",
+            "0",
+            "NaN"
+          ],
+          "answer": 1,
+          "explanation": "Every function returns undefined unless told otherwise."
+        },
+        {
+          "q": "try/catch exists to…",
+          "options": [
+            "Style errors",
+            "Handle runtime errors without crashing",
+            "Speed up code",
+            "Declare variables"
+          ],
+          "answer": 1,
+          "explanation": "Catch lets your program recover from exceptions."
+        },
+        {
+          "q": "Which loop is best to read every item of an array?",
+          "options": [
+            "while(true)",
+            "for...of",
+            "do...while",
+            "for...in"
+          ],
+          "answer": 1,
+          "explanation": "for...of iterates values cleanly; for...in iterates keys (avoid for arrays)."
+        },
+        {
+          "q": "7 + \"7\" evaluates to…",
+          "options": [
+            "14",
+            "\"77\"",
+            "Error",
+            "NaN"
+          ],
+          "answer": 1,
+          "explanation": "+ with a string concatenates: \"77\". Classic gotcha."
+        }
+      ]
+    },
+    {
+      "id": "quiz-dom",
+      "title": "DOM & Events",
+      "topic": "DOM",
+      "difficulty": "Intermediate",
+      "minutes": 10,
+      "marks": 8,
+      "objectives": [
+        "Check selection, manipulation and event handling skills"
+      ],
+      "questions": [
+        {
+          "q": "The DOM is…",
+          "options": [
+            "A CSS framework",
+            "The browser's live tree of the page that JS can change",
+            "A database",
+            "The file system"
+          ],
+          "answer": 1,
+          "explanation": "The DOM mirrors your HTML as objects you can manipulate."
+        },
+        {
+          "q": "document.querySelector('.card') returns…",
+          "options": [
+            "All .card elements",
+            "The first .card element",
+            "An error",
+            "The parent"
+          ],
+          "answer": 1,
+          "explanation": "querySelector = first match; querySelectorAll = all."
+        },
+        {
+          "q": "Safest way to change visible text?",
+          "options": [
+            "innerHTML = userInput",
+            "textContent = 'new text'",
+            "document.write",
+            "value = ..."
+          ],
+          "answer": 1,
+          "explanation": "textContent is safe from injection; avoid innerHTML with user data."
+        },
+        {
+          "q": "To toggle appearance from JS, prefer…",
+          "options": [
+            "element.style.color each time",
+            "classList.toggle('done')",
+            "alert()",
+            "innerHTML"
+          ],
+          "answer": 1,
+          "explanation": "CSS owns appearance via classes; JS owns state."
+        },
+        {
+          "q": "addEventListener('click', fn)…",
+          "options": [
+            "Runs fn immediately",
+            "Runs fn when a click happens",
+            "Deletes the listener",
+            "Only works on body"
+          ],
+          "answer": 1,
+          "explanation": "It registers a handler for future events."
+        },
+        {
+          "q": "A script in <head> without defer may crash because…",
+          "options": [
+            "CSS isn't loaded",
+            "The HTML elements don't exist yet",
+            "Browsers block scripts",
+            "It runs twice"
+          ],
+          "answer": 1,
+          "explanation": "querySelector returns null → put scripts at end of body or use defer."
+        },
+        {
+          "q": "event.key === 'Escape' is used to…",
+          "options": [
+            "Detect clicking outside",
+            "Detect the Escape keypress",
+            "Escape HTML",
+            "Clear the console"
+          ],
+          "answer": 1,
+          "explanation": "Keyboard events expose which key via event.key."
+        },
+        {
+          "q": "The state → render pattern means…",
+          "options": [
+            "Update variables, then update the DOM from them",
+            "Draw first, compute later",
+            "Never use variables",
+            "Reload the page"
+          ],
+          "answer": 0,
+          "explanation": "Data drives the display — the idea React later automates."
+        }
+      ]
+    },
+    {
+      "id": "quiz-forms",
+      "title": "Forms & Validation",
+      "topic": "Forms",
+      "difficulty": "Intermediate",
+      "minutes": 8,
+      "marks": 6,
+      "objectives": [
+        "Confirm accessible, honest form practices"
+      ],
+      "questions": [
+        {
+          "q": "Why must every input have a <label>?",
+          "options": [
+            "For styling",
+            "So screen readers announce the field; clicking the label focuses it",
+            "For validation",
+            "SEO"
+          ],
+          "answer": 1,
+          "explanation": "Labels are the accessibility + usability backbone of forms."
+        },
+        {
+          "q": "Client-side validation's real job is…",
+          "options": [
+            "Security",
+            "Better user experience",
+            "Storing data",
+            "Server load reduction only"
+          ],
+          "answer": 1,
+          "explanation": "It's UX. The server must validate again for real security."
+        },
+        {
+          "q": "role=\"alert\" on an error message…",
+          "options": [
+            "Colors it red",
+            "Makes screen readers announce it immediately",
+            "Blocks submission",
+            "Is deprecated"
+          ],
+          "answer": 1,
+          "explanation": "Assistive tech announces alerts without focus."
+        },
+        {
+          "q": "type=\"email\" gives you…",
+          "options": [
+            "Nothing special",
+            "Format validation + email keyboard on mobile",
+            "A popup",
+            "Server checks"
+          ],
+          "answer": 1,
+          "explanation": "Free validation and the right mobile keyboard."
+        },
+        {
+          "q": "event.preventDefault() on submit…",
+          "options": [
+            "Stops the page reload so you can validate/handle in JS",
+            "Deletes the form",
+            "Clears fields",
+            "Sends to server"
+          ],
+          "answer": 0,
+          "explanation": "Default submit navigates; preventDefault hands control to you."
+        },
+        {
+          "q": "If JavaScript is disabled, which validation survives?",
+          "options": [
+            "Your custom JS checks",
+            "HTML built-in attributes (required, type, pattern)",
+            "CSS :invalid styling only",
+            "None"
+          ],
+          "answer": 1,
+          "explanation": "HTML attributes are browser-native — but server validation is still essential."
+        }
+      ]
+    },
+    {
+      "id": "quiz-git",
+      "title": "Git & GitHub",
+      "topic": "Git & GitHub",
+      "difficulty": "Beginner",
+      "minutes": 12,
+      "marks": 8,
+      "objectives": [
+        "Test the three-areas model, remotes and safe workflow"
+      ],
+      "questions": [
+        {
+          "q": "git add does what?",
+          "options": [
+            "Saves to GitHub",
+            "Stages changes for the next commit",
+            "Creates a branch",
+            "Downloads changes"
+          ],
+          "answer": 1,
+          "explanation": "add stages; commit snapshots; push uploads."
+        },
+        {
+          "q": "Where do commits exist after git commit?",
+          "options": [
+            "GitHub",
+            "Your local repository",
+            "The staging area",
+            "Nowhere"
+          ],
+          "answer": 1,
+          "explanation": "Commits are local until you push."
+        },
+        {
+          "q": "git status is safe because it…",
+          "options": [
+            "Undoes changes",
+            "Only reports state, changes nothing",
+            "Uploads code",
+            "Deletes branches"
+          ],
+          "answer": 1,
+          "explanation": "status is the always-safe command when confused."
+        },
+        {
+          "q": "What belongs in .gitignore?",
+          "options": [
+            "index.html",
+            "node_modules/ and .env",
+            "README.md",
+            "css files"
+          ],
+          "answer": 1,
+          "explanation": "Dependencies and secrets never belong in history."
+        },
+        {
+          "q": "A merge conflict happens when…",
+          "options": [
+            "Two commits touch the same lines differently",
+            "You push twice",
+            "The internet is slow",
+            "Files are too big"
+          ],
+          "answer": 0,
+          "explanation": "Git asks you to resolve contradictory edits."
+        },
+        {
+          "q": "git switch -c feature creates…",
+          "options": [
+            "A remote",
+            "A new branch and switches to it",
+            "A commit",
+            "A clone"
+          ],
+          "answer": 1,
+          "explanation": "-c = create + switch in one step."
+        },
+        {
+          "q": "git pull is roughly…",
+          "options": [
+            "push + commit",
+            "fetch + merge from the remote",
+            "clone + delete",
+            "status"
+          ],
+          "answer": 1,
+          "explanation": "Pull brings remote changes down and merges them."
+        },
+        {
+          "q": "Why write meaningful commit messages?",
+          "options": [
+            "GitHub requires 50 chars",
+            "Future you and teammates need history that explains itself",
+            "They rank on Google",
+            "No reason"
+          ],
+          "answer": 1,
+          "explanation": "History is documentation — write it for readers."
+        }
+      ]
+    },
+    {
+      "id": "quiz-deployment",
+      "title": "Deployment",
+      "topic": "Deployment",
+      "difficulty": "Intermediate",
+      "minutes": 8,
+      "marks": 6,
+      "objectives": [
+        "Check hosting, DNS and troubleshooting basics"
+      ],
+      "questions": [
+        {
+          "q": "Deploying a website means…",
+          "options": [
+            "Saving files locally",
+            "Copying them to a server the public can reach",
+            "Zipping them",
+            "Committing to Git"
+          ],
+          "answer": 1,
+          "explanation": "Deployment = publish to a public host."
+        },
+        {
+          "q": "GitHub Pages serves your site at…",
+          "options": [
+            "github.com/username",
+            "username.github.io/repo-name/",
+            "pages.github",
+            "localhost"
+          ],
+          "answer": 1,
+          "explanation": "Note the subpath — use relative asset paths."
+        },
+        {
+          "q": "Images work locally but 404 on Pages. First check…",
+          "options": [
+            "Your monitor",
+            "Absolute vs relative paths and case sensitivity",
+            "The image size",
+            "Your keyboard"
+          ],
+          "answer": 1,
+          "explanation": "Subpath + case are the two classic culprits."
+        },
+        {
+          "q": "Domain registration and hosting are…",
+          "options": [
+            "The same service",
+            "Separate services connected by DNS",
+            "Both GitHub",
+            "Illegal to combine"
+          ],
+          "answer": 1,
+          "explanation": "Registrar sells the name; host serves the site; DNS connects them."
+        },
+        {
+          "q": "A CNAME record points…",
+          "options": [
+            "A domain to an IP",
+            "A subdomain to another name (e.g. www → github.io page)",
+            "Emails",
+            "Ports"
+          ],
+          "answer": 1,
+          "explanation": "CNAME = alias of a name; A = name → IPv4 address."
+        },
+        {
+          "q": "After pushing a fix, the live site updates because…",
+          "options": [
+            "Browsers auto-fix",
+            "Platforms like Vercel/Netlify rebuild on push",
+            "GitHub emails users",
+            "It never updates"
+          ],
+          "answer": 1,
+          "explanation": "Connected platforms redeploy automatically on push."
+        }
+      ]
+    },
+    {
+      "id": "quiz-react",
+      "title": "Introduction to React",
+      "topic": "React",
+      "difficulty": "Advanced",
+      "minutes": 10,
+      "marks": 6,
+      "objectives": [
+        "Gauge component, props and state understanding"
+      ],
+      "questions": [
+        {
+          "q": "A React component is…",
+          "options": [
+            "A CSS file",
+            "A function that returns UI (JSX)",
+            "A database table",
+            "A browser"
+          ],
+          "answer": 1,
+          "explanation": "Components are functions returning markup."
+        },
+        {
+          "q": "Props are…",
+          "options": [
+            "Mutable state",
+            "Read-only inputs passed from parent to child",
+            "Global variables",
+            "CSS classes"
+          ],
+          "answer": 1,
+          "explanation": "Props flow down; children don't edit them."
+        },
+        {
+          "q": "useState returns…",
+          "options": [
+            "One value",
+            "The value and its setter",
+            "A DOM node",
+            "A promise"
+          ],
+          "answer": 1,
+          "explanation": "const [value, setValue] = useState(initial)."
+        },
+        {
+          "q": "Changing state via its setter causes…",
+          "options": [
+            "A page reload",
+            "A re-render with fresh values",
+            "Nothing",
+            "A git commit"
+          ],
+          "answer": 1,
+          "explanation": "React re-runs your component and patches the DOM."
+        },
+        {
+          "q": "Why do lists need keys?",
+          "options": [
+            "Styling",
+            "Stable identity so React can update efficiently",
+            "SEO",
+            "They don't"
+          ],
+          "answer": 1,
+          "explanation": "Keys help the diffing algorithm match items across renders."
+        },
+        {
+          "q": "Before learning React you should be comfortable with…",
+          "options": [
+            "Only HTML",
+            "JavaScript functions, arrays, and the DOM",
+            "Python",
+            "Nothing"
+          ],
+          "answer": 1,
+          "explanation": "React is JS-heavy — fundamentals first."
+        }
+      ]
+    }
+  ]
+}

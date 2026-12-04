@@ -1,0 +1,3174 @@
+{
+  "learningJourney": [
+    {
+      "step": "01. Understand the Web",
+      "moduleId": "web-fundamentals",
+      "blurb": "How the internet, browsers and servers actually work"
+    },
+    {
+      "step": "02. Structure with HTML",
+      "moduleId": "html5",
+      "blurb": "Give content meaning: headings, links, forms, semantics"
+    },
+    {
+      "step": "03. Design with CSS",
+      "moduleId": "css3",
+      "blurb": "Colours, typography, the box model and styling systems"
+    },
+    {
+      "step": "04. Go Responsive",
+      "moduleId": "responsive",
+      "blurb": "One site for every screen with mobile-first design"
+    },
+    {
+      "step": "05. Layout with Flexbox",
+      "moduleId": "flexbox",
+      "blurb": "One-dimensional alignment without hacks"
+    },
+    {
+      "step": "06. Layout with Grid",
+      "moduleId": "grid",
+      "blurb": "Two-dimensional page structures in minutes"
+    },
+    {
+      "step": "07. Program with JavaScript",
+      "moduleId": "javascript",
+      "blurb": "Logic, data and the language of the browser"
+    },
+    {
+      "step": "08. Master the DOM",
+      "moduleId": "dom",
+      "blurb": "Make pages react to users in real time"
+    },
+    {
+      "step": "09. Validate Forms",
+      "moduleId": "forms",
+      "blurb": "Collect input accessibly and honestly"
+    },
+    {
+      "step": "10. Version Control with Git",
+      "moduleId": "git",
+      "blurb": "A time machine for every line you write"
+    },
+    {
+      "step": "11. Share on GitHub",
+      "moduleId": "github",
+      "blurb": "Backup, collaboration and a public portfolio"
+    },
+    {
+      "step": "12. Deploy Your Website",
+      "moduleId": "deployment",
+      "blurb": "From your laptop to a live URL"
+    },
+    {
+      "step": "13. Build Your Portfolio",
+      "moduleId": "portfolio",
+      "blurb": "Present your work like a professional"
+    },
+    {
+      "step": "14. Explore React",
+      "moduleId": "react",
+      "blurb": "Component-based interfaces at scale"
+    }
+  ],
+  "modules": [
+    {
+      "id": "web-fundamentals",
+      "number": 1,
+      "title": "Internet & Web Fundamentals",
+      "tagline": "Understand what the web actually is before you write a single line of code.",
+      "difficulty": "Beginner",
+      "hours": 6,
+      "icon": "Globe",
+      "objectives": [
+        "Explain the difference between the Internet and the World Wide Web",
+        "Describe client–server architecture in your own words",
+        "Identify the parts of a URL and explain what DNS does",
+        "Distinguish frontend from backend, and static from dynamic websites",
+        "Trace the journey a browser takes to display a webpage"
+      ],
+      "prerequisites": [],
+      "concepts": [
+        "Internet vs WWW",
+        "Client–server model",
+        "Browsers & servers",
+        "HTTP/HTTPS",
+        "URLs & domains",
+        "DNS",
+        "Frontend vs backend",
+        "Static vs dynamic",
+        "How a page loads",
+        "Hosting basics"
+      ],
+      "outcomes": [
+        "You can explain to a friend how a website reaches their screen, and name every technology involved."
+      ],
+      "resources": [
+        {
+          "label": "MDN — How the Web Works",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works"
+        },
+        {
+          "label": "web.dev — How browsers work",
+          "url": "https://web.dev/howbrowserswork/"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-fundamentals"
+      ],
+      "projectIds": [],
+      "nextModule": "html5",
+      "lessons": [
+        {
+          "id": "wf-1",
+          "title": "What Are the Internet and the Web?",
+          "minutes": 25,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "People use the words **Internet** and **web** interchangeably, but they are different things. The **Internet** is the global network of physical cables, routers and devices that can pass data to each other. The **World Wide Web** is one service that runs on top of it — a collection of pages (websites) linked together and fetched using HTTP. Email and online games also use the Internet, but they are not the web."
+            },
+            {
+              "type": "text",
+              "text": "Think of the Internet as the roads of a city, and the web as the delivery service driving on those roads. Other services (like WhatsApp calls or YouTube live streams) are different delivery services using the same roads. This distinction matters because a *website* is just one way to use the Internet — and it is the one you will learn to build."
+            },
+            {
+              "type": "heading",
+              "text": "Why this matters to you"
+            },
+            {
+              "type": "text",
+              "text": "Every skill in this course — HTML, CSS, JavaScript, Git, deployment — exists to participate in this one flow: making useful pages available to other people through the web. When you understand the flow, debugging stops being magic. If a page does not load, you can ask *which step failed?* instead of guessing randomly."
+            },
+            {
+              "type": "terminology",
+              "terms": [
+                {
+                  "term": "Internet",
+                  "def": "The global network of connected computers — the physical infrastructure."
+                },
+                {
+                  "term": "World Wide Web",
+                  "def": "A system of interlinked hypertext pages accessed via browsers using HTTP."
+                },
+                {
+                  "term": "Website",
+                  "def": "A collection of related web pages under one domain, e.g. dsvv.ac.in."
+                },
+                {
+                  "term": "Web application",
+                  "def": "A website you interact with like software — Gmail, YouTube Studio, Canva."
+                },
+                {
+                  "term": "Bandwidth",
+                  "def": "How much data can travel per second on a connection."
+                }
+              ]
+            },
+            {
+              "type": "infographic",
+              "id": "client-server",
+              "title": "Client–Server Architecture",
+              "caption": "Two programs, one conversation: your browser asks, a server answers."
+            },
+            {
+              "type": "heading",
+              "text": "How a browser loads a webpage"
+            },
+            {
+              "type": "text",
+              "text": "The request–response cycle above happens every time you open a page — usually within a few hundred milliseconds. Here is the same story as a step-by-step sequence you can memorise."
+            },
+            {
+              "type": "infographic",
+              "id": "web-page-load",
+              "title": "The Webpage Loading Journey",
+              "caption": "Six steps, less than a second. DNS → request → response → render."
+            },
+            {
+              "type": "tryit",
+              "title": "Watch a page load step by step",
+              "steps": [
+                "Open any website in Chrome and press F12 (opens Developer Tools).",
+                "Go to the Network tab, then reload the page (Ctrl+R).",
+                "Watch the list: the first row is usually the HTML document, then CSS, JS and images.",
+                "Each row is one HTTP request — exactly the flow in the diagram above."
+              ]
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "“The web and the Internet are the same thing.”",
+                  "right": "The Internet is the network; the web is a service on it.",
+                  "why": "Precise vocabulary helps you read documentation and debug correctly."
+                },
+                {
+                  "wrong": "“Websites live on my computer.”",
+                  "right": "Public websites live on servers that are always online.",
+                  "why": "That is why hosting exists — see the Deployment module later."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Internet = the network; Web = the linked-pages service on it.",
+                "Browsers are clients; they request; servers respond.",
+                "Loading a page = DNS lookup → HTTP request → response → render.",
+                "The Network tab in DevTools shows this cycle live."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — How the Web Works",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works"
+                },
+                {
+                  "label": "MDN — What is a web server?",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_web_server"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "wf-2",
+          "title": "URLs, Domains, DNS and HTTPS",
+          "minutes": 25,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **URL** (Uniform Resource Locator) is the exact address of one resource on the web — a page, an image, a file. Computers on a network identify each other with **IP addresses** (numbers like 103.21.244.17), but humans remember names. **DNS** (Domain Name System) is the directory that translates names into numbers, like a phone book for the Internet."
+            },
+            {
+              "type": "infographic",
+              "id": "url-anatomy",
+              "title": "Anatomy of a URL",
+              "caption": "Every URL has three readable parts: how to talk, where to go, what to get."
+            },
+            {
+              "type": "infographic",
+              "id": "dns-flow",
+              "title": "How DNS Resolves a Name",
+              "caption": "Before a single pixel loads, the name must become a number."
+            },
+            {
+              "type": "heading",
+              "text": "HTTP vs HTTPS"
+            },
+            {
+              "type": "text",
+              "text": "**HTTP** is the set of rules browsers and servers use to communicate. **HTTPS** is the same conversation, encrypted, so nobody between you and the server can read or tamper with the data. Any site asking for passwords, payments or personal details must use HTTPS — and today, all respectable sites do. As a developer you will want HTTPS on your deployed sites too; it is free with the services covered in the Deployment module."
+            },
+            {
+              "type": "infographic",
+              "id": "http-basics",
+              "title": "HTTP Requests, Responses & Status Codes",
+              "caption": "Every page visit is a formal request and a numbered answer."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Status code",
+                "Meaning",
+                "When you'll see it"
+              ],
+              "rows": [
+                [
+                  "200",
+                  "OK — success",
+                  "The page loaded normally"
+                ],
+                [
+                  "301 / 302",
+                  "Redirect",
+                  "The address moved somewhere else"
+                ],
+                [
+                  "404",
+                  "Not Found",
+                  "Typo in a URL, or a deleted page"
+                ],
+                [
+                  "500",
+                  "Server Error",
+                  "Something broke on the server's side"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Debug with status codes",
+              "text": "When your deployed page shows a blank screen or a 404, the status code tells you *which side* failed: 404 usually means a wrong path or filename; 500 means the problem is on the server, not your HTML."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "URL = protocol + domain + path to a resource.",
+                "DNS translates human names into IP numbers.",
+                "HTTPS = encrypted HTTP; required for anything sensitive.",
+                "Status codes (200, 404, 500) are your first debugging clue."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — What is a URL?",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_URL"
+                },
+                {
+                  "label": "MDN — What is a domain name?",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_domain_name"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "wf-3",
+          "title": "Frontend vs Backend, Static vs Dynamic",
+          "minutes": 20,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Web development splits into two worlds. The **frontend** is everything that happens inside the user's browser — layout, colours, buttons, animations, form checks. The **backend** is everything that happens on a server — storing data, checking passwords, processing payments. This course is a frontend-first course: HTML, CSS, JavaScript, Git and deployment. Backend skills (Node.js, databases) are a later, separate journey."
+            },
+            {
+              "type": "infographic",
+              "id": "frontend-backend",
+              "title": "Frontend vs Backend",
+              "caption": "The browser world and the server world, and the HTTP bridge between them."
+            },
+            {
+              "type": "infographic",
+              "id": "static-dynamic",
+              "title": "Static vs Dynamic Websites",
+              "caption": "You will build static sites first — and that is the right order."
+            },
+            {
+              "type": "text",
+              "text": "A **static** website ships the same files to every visitor. It is fast, cheap to host, and perfect for portfolios, event pages, documentation and college clubs. A **dynamic** website generates pages per request using server code and databases — needed when each user sees their own data. Nearly everything you build in your first year is static, and that is not a limitation: professional portfolios, product pages and business sites are commonly static."
+            },
+            {
+              "type": "interview",
+              "questions": [
+                {
+                  "q": "What is the difference between the Internet and the WWW?",
+                  "a": "The Internet is the global hardware network; the WWW is a hypertext service running on it, accessed over HTTP with browsers."
+                },
+                {
+                  "q": "What happens when you type a URL and press Enter?",
+                  "a": "DNS resolves the domain to an IP, the browser sends an HTTP request to that server, the server responds with files (HTML first, then CSS/JS/images), and the browser parses and renders them."
+                },
+                {
+                  "q": "Why is HTTPS important?",
+                  "a": "It encrypts the request/response so data cannot be read or altered in transit; it is essential for logins, payments, and is required by modern browsers for many APIs."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Frontend = browser-side (HTML/CSS/JS). Backend = server-side.",
+                "Static = same files for everyone. Dynamic = generated per request.",
+                "Your first-year projects are static — and deployable for free."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — Client-server overview",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Client-Server_overview"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "html5",
+      "number": 2,
+      "title": "HTML5",
+      "tagline": "The skeleton of every website — learn to structure content the professional way.",
+      "difficulty": "Beginner",
+      "hours": 14,
+      "icon": "FileCode",
+      "objectives": [
+        "Write a valid, complete HTML5 document from memory",
+        "Use headings, paragraphs, links, images, lists and tables correctly",
+        "Structure pages with semantic elements instead of div soup",
+        "Build accessible forms with proper labels",
+        "Add images with meaningful alt text and metadata with titles"
+      ],
+      "prerequisites": [
+        "web-fundamentals"
+      ],
+      "concepts": [
+        "Document structure",
+        "Elements & attributes",
+        "Headings & paragraphs",
+        "Links & images",
+        "Lists & tables",
+        "Semantic HTML",
+        "Forms",
+        "Audio & video",
+        "Metadata",
+        "Accessibility",
+        "Common errors"
+      ],
+      "outcomes": [
+        "You can hand-write a multi-section page — like a college event page — with correct semantics and accessibility."
+      ],
+      "resources": [
+        {
+          "label": "MDN HTML basics",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics"
+        },
+        {
+          "label": "web.dev Learn HTML",
+          "url": "https://web.dev/learn/html"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-html"
+      ],
+      "projectIds": [
+        "personal-intro",
+        "resume-site",
+        "book-movie-site"
+      ],
+      "nextModule": "css3",
+      "lessons": [
+        {
+          "id": "html-1",
+          "title": "Your First HTML Document",
+          "minutes": 30,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**HTML (HyperText Markup Language)** describes the *structure* of a page: this is a heading, this is a paragraph, this is an image. It is not a programming language — it has no loops or logic. It is a markup language: you wrap content in tags that tell the browser what each piece *is*. The browser reads your HTML and builds the page."
+            },
+            {
+              "type": "infographic",
+              "id": "html-anatomy",
+              "title": "HTML Document Anatomy",
+              "caption": "Every page you build follows this family-tree shape."
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "caption": "index.html — the smallest complete page you will write in this course",
+              "code": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>My First Page</title>\n  </head>\n  <body>\n    <h1>Hello, WDLE!</h1>\n    <p>I am learning web development at DSVV.</p>\n  </body>\n</html>"
+            },
+            {
+              "type": "text",
+              "text": "Line by line: `<!DOCTYPE html>` tells the browser this is modern HTML. `<html lang=\"en\">` wraps everything and declares the language (important for screen readers). `<head>` holds *information about* the page — the character set, the mobile viewport rule, and the tab title. `<body>` holds everything *visible*."
+            },
+            {
+              "type": "infographic",
+              "id": "html-elements",
+              "title": "The Four Parts of an Element",
+              "caption": "Opening tag + content + attributes + closing tag = one element."
+            },
+            {
+              "type": "heading",
+              "text": "Headings, paragraphs and text"
+            },
+            {
+              "type": "text",
+              "text": "Use `<h1>` to `<h6>` for headings — one `<h1>` per page, then descend in order without skipping levels. Screen readers and Google both use this hierarchy to understand your page. Paragraphs go in `<p>`. For emphasis use `<strong>` (important) and `<em>` (stress), not `<b>`/`<i>` — they carry *meaning*, not just looks."
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "code": "<h1>Department of Computer Science</h1>\n<h2>About the department</h2>\n<p>The department offers <strong>BCA</strong> and <em>M.Sc.</em> programmes.</p>"
+            },
+            {
+              "type": "tryit",
+              "title": "Build and open your first page",
+              "steps": [
+                "Create a folder `my-first-site`; inside it create `index.html` with the code above.",
+                "Open the file in VS Code and double-click it (or drag it) into Chrome.",
+                "Change the `<h1>` text and reload — see the page change.",
+                "Look at the browser tab: the `<title>` is what appears there."
+              ],
+              "expected": "A white page with one big heading, one paragraph, and your title in the tab."
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "<H1>Hello</h1>",
+                  "right": "<h1>Hello</h1>",
+                  "why": "Tags are lowercase by convention; mixing case invites errors."
+                },
+                {
+                  "wrong": "Forgetting the viewport meta tag",
+                  "right": "Always include it in <head>",
+                  "why": "Without it your page looks tiny and zoomed-out on phones, and media queries misbehave."
+                },
+                {
+                  "wrong": "Using three <h1>s for three sections",
+                  "right": "One <h1>, then <h2>/<h3> in order",
+                  "why": "Skipping heading levels confuses screen readers and hurts SEO."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "points": [
+                "HTML = structure. Tags wrap content; attributes describe them.",
+                "head = invisible info; body = visible content.",
+                "One h1 per page; headings in logical order.",
+                "Always start from the full document skeleton above."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — Basic HTML text",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/HTML_text_fundamentals"
+                },
+                {
+                  "label": "web.dev — Learn HTML overview",
+                  "url": "https://web.dev/learn/html/overview"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "html-2",
+          "title": "Links, Images, Lists & Tables",
+          "minutes": 35,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Links and images are what make the web a *web* — pages connected to pages, pages carrying pictures. Lists organise content humans scan quickly, and tables show genuinely tabular data like timetables. These four tools cover most of the content in any beginner project."
+            },
+            {
+              "type": "heading",
+              "text": "Links: <a> and href"
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "caption": "Three kinds of links you will use constantly",
+              "code": "<a href=\"https://www.dsvv.ac.in\" target=\"_blank\" rel=\"noopener\">DSVV website</a>\n\n<a href=\"about.html\">About page (same site, relative path)</a>\n\n<a href=\"#contact\">Jump to contact section on this page</a>"
+            },
+            {
+              "type": "text",
+              "text": "A **relative path** (`about.html`) points inside your own project; an **absolute URL** points anywhere. In-page links (`#contact`) scroll to the element whose `id=\"contact\"`. `target=\"_blank\"` opens a new tab — always pair it with `rel=\"noopener\"` for security."
+            },
+            {
+              "type": "heading",
+              "text": "Images: <img> and alt"
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "code": "<img src=\"images/campus.jpg\" alt=\"Students walking between DSVV campus buildings\" width=\"600\" />"
+            },
+            {
+              "type": "text",
+              "text": "`<img>` is a **void element** — no closing tag, no content between tags. `src` is the path; `alt` is text describing the image for screen readers and for when the image fails to load. Good alt text describes *information the image carries*, not \"image of\" or \"picture\". If the image is purely decorative, use `alt=\"\"` (empty) so screen readers skip it."
+            },
+            {
+              "type": "callout",
+              "variant": "mistake",
+              "title": "The #1 broken-image cause",
+              "text": "src=\"Images/campus.jpg\" fails on servers when your folder is actually named images (lowercase). Local Windows/Mac machines forgive case; the web server does not. Always match case exactly."
+            },
+            {
+              "type": "heading",
+              "text": "Lists"
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "code": "<ul>\n  <li>HTML</li>\n  <li>CSS</li>\n  <li>JavaScript</li>\n</ul>\n\n<ol>\n  <li>Download VS Code</li>\n  <li>Create index.html</li>\n  <li>Open it in a browser</li>\n</ol>"
+            },
+            {
+              "type": "text",
+              "text": "`<ul>` is a bullet list; `<ol>` is a numbered list. Only `<li>` may be a direct child. Navigation menus, skill lists, feature lists — all are lists semantically."
+            },
+            {
+              "type": "heading",
+              "text": "Tables (for data, never for layout)"
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "code": "<table>\n  <thead>\n    <tr><th>Module</th><th>Hours</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>HTML5</td><td>14</td></tr>\n    <tr><td>CSS3</td><td>16</td></tr>\n  </tbody>\n</table>"
+            },
+            {
+              "type": "text",
+              "text": "Use `<th>` for header cells (it helps screen readers announce column names). Never use tables to position content — that is a 2005 habit; CSS layout tools (Flexbox/Grid) do that job now."
+            },
+            {
+              "type": "tryit",
+              "title": "Add a links + images + list section",
+              "steps": [
+                "In your `my-first-site` folder, create an `images` subfolder and save any photo inside it as me.jpg.",
+                "Add an <img> with a real alt description.",
+                "Add a <ul> with three hobbies as <li> items.",
+                "Add a link back to the DSVV homepage with target=\"_blank\" and rel=\"noopener\"."
+              ],
+              "expected": "Your page shows the photo (alt text if missing), a bulleted hobby list, and a working external link."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "<a href> links; relative paths point inside your project.",
+                "<img src alt> — alt text is not optional for meaningful images.",
+                "<ul>/<ol> with <li> children for any list-like content.",
+                "Tables are for data; layout belongs to CSS."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — Images in HTML",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Images_in_HTML"
+                },
+                {
+                  "label": "MDN — Creating hyperlinks",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "html-3",
+          "title": "Semantic HTML & Page Structure",
+          "minutes": 30,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A `<div>` means nothing — it is a blank box. **Semantic elements** are boxes with meaning: `<header>` is the page header, `<nav>` is the menu, `<main>` is the main content, `<article>` is a self-contained post, `<aside>` is related extras, `<footer>` is the footer. Using them makes your code readable, helps screen readers navigate, and improves how search engines read your page."
+            },
+            {
+              "type": "infographic",
+              "id": "semantic-layout",
+              "title": "The Semantic Page Blueprint",
+              "caption": "Almost every page you build fits this skeleton."
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "caption": "A complete semantic page skeleton you will reuse in every project",
+              "code": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>College Club — Home</title>\n</head>\n<body>\n  <header>\n    <h1>Code Club DSVV</h1>\n    <nav>\n      <a href=\"index.html\">Home</a>\n      <a href=\"events.html\">Events</a>\n      <a href=\"contact.html\">Contact</a>\n    </nav>\n  </header>\n\n  <main>\n    <section>\n      <h2>Upcoming events</h2>\n      <article>\n        <h3>Web Dev Bootcamp</h3>\n        <p>A two-day hands-on bootcamp for first-year students.</p>\n      </article>\n    </section>\n    <aside>\n      <h2>Quick links</h2>\n      <ul><li><a href=\"#\">Registration form</a></li></ul>\n    </aside>\n  </main>\n\n  <footer>\n    <p>© 2026 Code Club, DSVV</p>\n  </footer>\n</body>\n</html>"
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "div is a last resort",
+              "text": "Reach for a semantic tag first. Use <div> only when you need a plain box purely for styling and no meaningful element fits. Ask: “what IS this content?” — the answer is usually header, nav, main, article, section, aside or footer."
+            },
+            {
+              "type": "heading",
+              "text": "Metadata: title, description and favicon"
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "code": "<title>Code Club DSVV — Web Development for Students</title>\n<meta name=\"description\" content=\"Weekly web development workshops for DSVV students.\" />\n<link rel=\"icon\" href=\"images/favicon.png\" />"
+            },
+            {
+              "type": "text",
+              "text": "`<title>` appears in the browser tab and in Google results; `<meta name=\"description\">` is the snippet under results. Titles should be unique per page and descriptive — \"Home\" is a wasted title. These small tags are your first SEO habit."
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "<div class=\"header\">…</div>",
+                  "right": "<header>…</header>",
+                  "why": "Semantic tags carry meaning for assistive tech and search engines; a class name carries meaning only for you."
+                },
+                {
+                  "wrong": " Putting <nav> around every list of links inside <main>",
+                  "right": "One primary <nav> (a second is allowed only if labelled with aria-label)",
+                  "why": "Screen-reader users jump to nav landmarks; duplicate unlabeled navs waste their time."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Semantic tags name their content: header, nav, main, article, aside, footer.",
+                "One <main> per page; <div> only when nothing semantic fits.",
+                "Unique, descriptive <title> and <meta description> on every page.",
+                "Semantic HTML = free accessibility and SEO improvements."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — Document and website structure",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure"
+                },
+                {
+                  "label": "web.dev — Semantic HTML",
+                  "url": "https://web.dev/learn/html/semantic-html"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "html-4",
+          "title": "Forms, Media & Accessibility",
+          "minutes": 35,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Forms are how websites collect input — registrations, feedback, contact messages. Media tags bring audio and video into pages without plugins. Both need accessibility habits from day one, because a form a screen-reader user cannot complete is a broken form."
+            },
+            {
+              "type": "heading",
+              "text": "A complete, accessible form"
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "caption": "Registration form pattern used in the Event Registration project",
+              "code": "<form action=\"/register\" method=\"post\">\n  <p>\n    <label for=\"name\">Full name</label>\n    <input type=\"text\" id=\"name\" name=\"name\" required />\n  </p>\n  <p>\n    <label for=\"email\">Email</label>\n    <input type=\"email\" id=\"email\" name=\"email\" required />\n  </p>\n  <p>\n    <label for=\"dept\">Department</label>\n    <select id=\"dept\" name=\"dept\">\n      <option value=\"cs\">Computer Science</option>\n      <option value=\"mgmt\">Management</option>\n    </select>\n  </p>\n  <p>\n    <label for=\"msg\">Message</label>\n    <textarea id=\"msg\" name=\"msg\" rows=\"4\"></textarea>\n  </p>\n  <button type=\"submit\">Register</button>\n</form>"
+            },
+            {
+              "type": "text",
+              "text": "Three rules make this accessible: every input has a `<label for>` pointing at its `id`; every input has a `name` (without it the browser cannot send its data); and `type` matches the content (`email` shows a mobile email keyboard and blocks non-emails automatically). The `required` attribute gives free client-side validation — the browser refuses to submit empty fields."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Input type",
+                "Best for",
+                "Browser behaviour"
+              ],
+              "rows": [
+                [
+                  "text",
+                  "Names, single-line text",
+                  "Basic text keyboard"
+                ],
+                [
+                  "email",
+                  "Email addresses",
+                  "Validates format, @ keyboard on mobile"
+                ],
+                [
+                  "tel",
+                  "Phone numbers",
+                  "Number pad on mobile"
+                ],
+                [
+                  "number",
+                  "Quantity, marks",
+                  "Arrow steppers, blocks letters"
+                ],
+                [
+                  "date",
+                  "Deadlines, birthdays",
+                  "Native date picker"
+                ],
+                [
+                  "password",
+                  "Passwords",
+                  "Masked characters"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Audio and video"
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "code": "<video src=\"media/clip.mp4\" controls width=\"480\"></video>\n\n<audio src=\"media/talk.mp3\" controls></audio>"
+            },
+            {
+              "type": "text",
+              "text": "The `controls` attribute shows play/pause UI. Provide your own files or royalty-free media; not every browser plays every format, so MP4 with H.264 is the safe video default. Add `muted` + `autoplay` together if a background video must start without user action (browsers block unmuted autoplay)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Frontend validation is not security",
+              "text": "The browser's `required`, `type=email` etc. are conveniences for honest users. Anyone can open DevTools and bypass them. Real validation must happen again on a server — covered properly in the Forms & Validation module."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "label[for] + input[id] pairs are the #1 accessibility habit.",
+                "name attributes are required for submission; type gives free validation.",
+                "Use the right input type for better mobile keyboards.",
+                "<video>/<audio> with controls need no plugins."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — Web forms basics",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/Forms"
+                },
+                {
+                  "label": "MDN — HTML video and audio",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "css3",
+      "number": 3,
+      "title": "CSS3",
+      "tagline": "Turn plain structure into a designed experience — colours, spacing, typography, layout.",
+      "difficulty": "Beginner",
+      "hours": 16,
+      "icon": "Palette",
+      "objectives": [
+        "Apply CSS with external stylesheets using selectors",
+        "Explain and use the box model in every layout decision",
+        "Use units (px, %, rem, em) appropriately",
+        "Control positioning and display for common UI patterns",
+        "Organise CSS so it stays maintainable as projects grow"
+      ],
+      "prerequisites": [
+        "html5"
+      ],
+      "concepts": [
+        "Adding CSS",
+        "Selectors",
+        "Colors & typography",
+        "Backgrounds & borders",
+        "Box model",
+        "Margin & padding",
+        "Display",
+        "Positioning",
+        "Units",
+        "Specificity & inheritance",
+        "Pseudo-classes",
+        "Organization"
+      ],
+      "outcomes": [
+        "You can style a semantic HTML page into a clean, modern design without copying CSS you don't understand."
+      ],
+      "resources": [
+        {
+          "label": "MDN CSS basics",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics"
+        },
+        {
+          "label": "web.dev Learn CSS",
+          "url": "https://web.dev/learn/css"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-css"
+      ],
+      "projectIds": [
+        "personal-intro",
+        "resume-site",
+        "book-movie-site",
+        "restaurant-site"
+      ],
+      "nextModule": "responsive",
+      "lessons": [
+        {
+          "id": "css-1",
+          "title": "Selectors, Colors & Typography",
+          "minutes": 35,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**CSS (Cascading Style Sheets)** describes how HTML should *look*. A CSS file is a list of rules; each rule selects elements and declares properties for them. The selector decides *what* gets styled; the declarations decide *how*."
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "caption": "style.css — one rule, three declarations",
+              "code": "h1 {\n  color: #1d4ed8;\n  font-size: 2rem;\n  font-family: Georgia, serif;\n}"
+            },
+            {
+              "type": "infographic",
+              "id": "css-cascade",
+              "title": "Three Ways to Add CSS — and the Cascade",
+              "caption": "External stylesheets are the professional default."
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "caption": "Connecting the stylesheet (in <head>)",
+              "code": "<link rel=\"stylesheet\" href=\"style.css\" />"
+            },
+            {
+              "type": "heading",
+              "text": "The selector family you need first"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Selector",
+                "Matches",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "element",
+                  "All elements of that type",
+                  "p { }"
+                ],
+                [
+                  ".class",
+                  "Elements with that class",
+                  ".card { }"
+                ],
+                [
+                  "#id",
+                  "The one element with that id",
+                  "#top { }"
+                ],
+                [
+                  "A B",
+                  "B inside A (descendant)",
+                  "nav a { }"
+                ],
+                [
+                  "A, B",
+                  "A and B (group)",
+                  "h1, h2 { }"
+                ],
+                [
+                  ":hover",
+                  "When pointed at (pseudo-class)",
+                  "a:hover { }"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "**Classes are your everyday tool**: you design reusable styles (`.card`, `.btn-primary`) and apply them in HTML with `class=\"card\"`. IDs are for unique elements (one per page) and in-page links. Prefer classes for styling — IDs are too specific and create fights you do not need."
+            },
+            {
+              "type": "infographic",
+              "id": "css-specificity",
+              "title": "The Specificity Ladder",
+              "caption": "When two rules fight, the more specific one wins."
+            },
+            {
+              "type": "heading",
+              "text": "Colour and typography"
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "code": ":root {\n  --brand: #2563eb;\n  --ink: #0b1f3a;\n  --paper: #f8fafc;\n}\n\nbody {\n  background: var(--paper);\n  color: var(--ink);\n  font-family: system-ui, sans-serif;\n  line-height: 1.6;\n}\n\nh1, h2 { color: var(--brand); }"
+            },
+            {
+              "type": "text",
+              "text": "**CSS variables** (`--name`) store design decisions once and reuse them everywhere — the foundation of the design-token system this very platform uses. `system-ui` matches the user's device font: fast and native-feeling. `line-height: 1.6` is a readable default for body text; headings use larger, bolder values."
+            },
+            {
+              "type": "tryit",
+              "title": "Style your first page",
+              "steps": [
+                "Open your my-first-site project; create style.css and link it.",
+                "Copy the :root + body rules above and reload.",
+                "Add a .highlight class with background: #fef3c7 and apply it to one paragraph.",
+                "Change --brand to #06b6d4 and watch every usage update."
+              ],
+              "expected": "A soft background, dark readable text, blue headings — with one variable controlling all brand colour."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "CSS rule = selector + declarations.",
+                "External stylesheet via <link> is the professional default.",
+                "Classes for reusable styles; CSS variables for design tokens.",
+                "Specificity: element < class < id < inline."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — CSS selectors",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors"
+                },
+                {
+                  "label": "MDN — Handling conflicts (cascade)",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "css-2",
+          "title": "The Box Model, Units & Spacing",
+          "minutes": 35,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Every element on a page is a rectangle, and every rectangle is four nested layers: the **content**, its **padding**, the **border**, and the **margin** outside. Master this one picture and 80% of \"why is there a weird gap?\" mysteries disappear."
+            },
+            {
+              "type": "infographic",
+              "id": "box-model",
+              "title": "The Box Model",
+              "caption": "Content → padding → border → margin. Learn the luggage analogy once, use it forever."
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "caption": "The reset you should start every project with",
+              "code": "*, *::before, *::after {\n  box-sizing: border-box;\n}\n\nbody {\n  margin: 0;\n}"
+            },
+            {
+              "type": "text",
+              "text": "`box-sizing: border-box` changes width calculations so `width: 300px` means the *whole box* including padding and border — the sane behaviour everyone uses. The `body { margin: 0 }` line removes the browser's default page gap. Without these two rules, layouts surprise you."
+            },
+            {
+              "type": "heading",
+              "text": "Units: when to use which"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Unit",
+                "Means",
+                "Use for"
+              ],
+              "rows": [
+                [
+                  "px",
+                  "Fixed pixels",
+                  "Borders, precise small details"
+                ],
+                [
+                  "%",
+                  "Percent of the parent",
+                  "Fluid widths inside layouts"
+                ],
+                [
+                  "rem",
+                  "× root font size (usually 16px)",
+                  "Font sizes, spacing that should scale"
+                ],
+                [
+                  "em",
+                  "× the element's own font size",
+                  "Component-internal spacing"
+                ],
+                [
+                  "vh / vw",
+                  "1% of viewport height / width",
+                  "Full-screen hero sections"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "A practical beginner rule: **borders and 1px details in px; text in rem; spacing in rem; container widths in % or max-width in rem**. Because rem scales with the user's chosen font size, your design respects accessibility preferences automatically."
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "code": ".card {\n  max-width: 24rem;        /* ~384px, scales with user font size */\n  padding: 1.5rem;         /* inner breathing room */\n  border: 1px solid #e2e8f0;\n  border-radius: 0.75rem;  /* rounded corners */\n  margin: 0 auto;          /* centers horizontally */\n}"
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Margin vs padding in one line",
+              "text": "Padding pushes content away from the element's own edge (inside the box); margin pushes neighbouring boxes away (outside the box). Padding shows the background; margin never does."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Every element = content + padding + border + margin.",
+                "Start every project with box-sizing: border-box + margin: 0.",
+                "rem for text/spacing; px for hairlines; % for fluid widths.",
+                "margin: 0 auto centers a block element."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — The box model",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model"
+                },
+                {
+                  "label": "MDN — CSS values and units",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "css-3",
+          "title": "Display, Positioning & Pseudo-classes",
+          "minutes": 35,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Two properties decide how elements behave in the flow of the page: **display** (what kind of box is it?) and **position** (where does it sit?). Together with pseudo-classes for interactive states, they cover nearly everything before you reach Flexbox and Grid."
+            },
+            {
+              "type": "heading",
+              "text": "display: the box's nature"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Value",
+                "Behaviour",
+                "Typical use"
+              ],
+              "rows": [
+                [
+                  "block",
+                  "Full width, starts a new line",
+                  "Sections, paragraphs, divs"
+                ],
+                [
+                  "inline",
+                  "Flows within text, no width/height",
+                  "Links, <strong>, <em>"
+                ],
+                [
+                  "inline-block",
+                  "Flows inline but accepts size",
+                  "Badges, small buttons"
+                ],
+                [
+                  "none",
+                  "Removed from the page entirely",
+                  "Toggling visibility with JS"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "position: breaking out of the flow"
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "code": ".site-header {\n  position: sticky;   /* stays visible when scrolling */\n  top: 0;\n  background: #fff;\n  z-index: 10;\n}\n\n.badge {\n  position: absolute;  /* placed relative to nearest positioned ancestor */\n  top: -8px;\n  right: -8px;\n}\n\n.hero {\n  position: relative;  /* the anchor for absolute children */\n}"
+            },
+            {
+              "type": "text",
+              "text": "`static` is the default (normal flow). `relative` keeps the spot but allows offsets and becomes the reference for absolute children. `absolute` removes the element from flow and pins it to the nearest positioned ancestor. `fixed` pins to the browser window; `sticky` is a scroll-aware hybrid — the modern choice for headers."
+            },
+            {
+              "type": "heading",
+              "text": "Interactive states with pseudo-classes"
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "code": ".btn { background: #2563eb; color: #fff; }\n.btn:hover  { background: #1d4ed8; }   /* mouse over */\n.btn:focus-visible { outline: 3px solid #93c5fd; }  /* keyboard users */\na:visited   { color: #6d28d9; }        /* already-seen link */"
+            },
+            {
+              "type": "text",
+              "text": "`:hover` gives mouse feedback; `:focus-visible` gives keyboard users a clear indicator — keep it, never `outline: none` without a replacement. These states are how a static page starts feeling alive before JavaScript enters."
+            },
+            {
+              "type": "callout",
+              "variant": "mistake",
+              "title": "The z-index trap",
+              "text": "position/z-index only work together: z-index has no effect on statically positioned elements. If z-index seems ignored, check that the element (or its ancestor for absolute) actually has a position other than static."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "display decides the box type; position decides placement.",
+                "sticky for headers, relative+absolute for badges/overlays.",
+                ":hover and :focus-visible make interfaces feel responsive.",
+                "z-index needs a non-static position to apply."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — Display",
+                  "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/display"
+                },
+                {
+                  "label": "MDN — Position",
+                  "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "responsive",
+      "number": 4,
+      "title": "Responsive Web Design",
+      "tagline": "One website that works beautifully on every screen — phone, tablet, laptop.",
+      "difficulty": "Beginner",
+      "hours": 8,
+      "icon": "Smartphone",
+      "objectives": [
+        "Explain mobile-first design and why it is the default strategy",
+        "Use the viewport meta tag and relative units correctly",
+        "Write media queries that add tablet/desktop enhancements",
+        "Make images flexible and navigation responsive",
+        "Test layouts at multiple widths systematically"
+      ],
+      "prerequisites": [
+        "css3"
+      ],
+      "concepts": [
+        "Responsive principles",
+        "Mobile-first",
+        "Viewport meta",
+        "Relative units",
+        "Media queries",
+        "Flexible images",
+        "Responsive navigation",
+        "Responsive grids",
+        "Testing viewports",
+        "Common layout bugs"
+      ],
+      "outcomes": [
+        "Your pages adapt cleanly from 320px phones to 1440px desktops without horizontal scroll."
+      ],
+      "resources": [
+        {
+          "label": "MDN — Responsive design",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design"
+        },
+        {
+          "label": "web.dev — Learn responsive design",
+          "url": "https://web.dev/learn/design"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-responsive"
+      ],
+      "projectIds": [
+        "restaurant-site",
+        "club-site",
+        "event-registration"
+      ],
+      "nextModule": "flexbox",
+      "lessons": [
+        {
+          "id": "rwd-1",
+          "title": "Mobile-First & Media Queries",
+          "minutes": 30,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "More than half of web traffic comes from phones — including most college students visiting any site you build. **Mobile-first** means you write the small-screen styles first, then use **media queries** to *add* enhancements as the screen grows. This is easier than shrinking a desktop design, and it forces content priorities to be decided early."
+            },
+            {
+              "type": "infographic",
+              "id": "responsive-breakpoints",
+              "title": "Mobile-First Breakpoints",
+              "caption": "Base styles for phones; @media adds tablet and desktop upgrades."
+            },
+            {
+              "type": "infographic",
+              "id": "media-query",
+              "title": "Media Query + Viewport Meta Anatomy",
+              "caption": "Two pieces of syntax make responsiveness possible at all."
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "caption": "A complete mobile-first card grid",
+              "code": ".cards {\n  display: grid;\n  gap: 1rem;\n  grid-template-columns: 1fr;        /* phones: stacked */\n}\n\n@media (min-width: 640px) {\n  .cards { grid-template-columns: repeat(2, 1fr); }  /* tablets */\n}\n\n@media (min-width: 1024px) {\n  .cards { grid-template-columns: repeat(3, 1fr); }  /* laptops */\n}"
+            },
+            {
+              "type": "text",
+              "text": "Read it bottom-up: phones get one column, 640px+ gets two, 1024px+ gets three. `min-width` queries stack — each level adds to the previous, never fights it. This ascending pattern is the single most valuable responsive habit you can build."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Where breakpoints come from",
+              "text": "Do not hunt for magic device sizes. Set breakpoints where your *design* starts looking cramped or stretched — usually 640px, 768px, 1024px, 1280px are enough for student projects."
+            },
+            {
+              "type": "tryit",
+              "title": "Feel it break, then fix it",
+              "steps": [
+                "Open your page in Chrome, press F12, then Ctrl+Shift+M (device toolbar).",
+                "Set width to 375px (iPhone size). Note anything overflowing horizontally.",
+                "Add the mobile-first CSS above and watch columns change live as you drag the width."
+              ],
+              "expected": "Cards stack on phone width and smoothly become 2 then 3 columns as you widen."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Design for phones first; enhance with min-width queries.",
+                "The viewport meta tag is mandatory for phones to behave.",
+                "Breakpoints at 640 / 768 / 1024 / 1280 cover student projects.",
+                "Test with DevTools device toolbar at every stage."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — Using media queries",
+                  "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "rwd-2",
+          "title": "Flexible Content & Responsive Navigation",
+          "minutes": 30,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Fixed-width images and rigid menus are the two classic causes of broken mobile pages. Both have one-line-class fixes once you know them."
+            },
+            {
+              "type": "heading",
+              "text": "Fluid images in one line"
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "code": "img {\n  max-width: 100%;\n  height: auto;\n  display: block;\n}"
+            },
+            {
+              "type": "text",
+              "text": "`max-width: 100%` means an image can shrink below its natural size but never overflow its container. `height: auto` keeps the aspect ratio. `display: block` removes the tiny inline gap under images. Put this in every project's base CSS."
+            },
+            {
+              "type": "heading",
+              "text": "The hamburger navigation pattern"
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "code": "<header class=\"site-header\">\n  <a class=\"brand\" href=\"index.html\">MySite</a>\n  <button class=\"menu-btn\" aria-expanded=\"false\" aria-controls=\"site-nav\">☰ Menu</button>\n  <nav id=\"site-nav\" class=\"site-nav\">\n    <a href=\"index.html\">Home</a>\n    <a href=\"about.html\">About</a>\n    <a href=\"contact.html\">Contact</a>\n  </nav>\n</header>"
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "code": ".site-nav { display: none; }\n.menu-btn { display: block; }\n\n@media (min-width: 768px) {\n  .menu-btn { display: none; }\n  .site-nav { display: flex; gap: 1.5rem; }\n}\n\n/* JS toggles .open on small screens */\n.site-nav.open { display: flex; flex-direction: column; }"
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "code": "const btn = document.querySelector('.menu-btn');\nconst nav = document.querySelector('.site-nav');\n\nbtn.addEventListener('click', () => {\n  const open = nav.classList.toggle('open');\n  btn.setAttribute('aria-expanded', String(open));\n});"
+            },
+            {
+              "type": "text",
+              "text": "This is the standard trio: CSS hides/shows by breakpoint, JS toggles a class on small screens, and `aria-expanded` tells screen readers the menu state. You will implement this exact pattern in the College Club project."
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "Fixed width containers like width: 1200px",
+                  "right": "max-width + percentage-based widths",
+                  "why": "Fixed widths force horizontal scrolling on phones — the most visible beginner bug."
+                },
+                {
+                  "wrong": "Hiding content on mobile with display:none that has no mobile equivalent",
+                  "right": "Restructure for mobile instead",
+                  "why": "Phone users need the same information, arranged differently."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "points": [
+                "max-width:100% + height:auto = fluid images forever.",
+                "Hamburger = CSS breakpoint + JS class toggle + aria-expanded.",
+                "Never force horizontal scroll; let widths be flexible."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "web.dev — Responsive images",
+                  "url": "https://web.dev/learn/design/responsive-images"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flexbox",
+      "number": 5,
+      "title": "CSS Flexbox",
+      "tagline": "The one-dimensional layout engine — navbars, toolbars and perfect centering.",
+      "difficulty": "Beginner",
+      "hours": 5,
+      "icon": "MoveHorizontal",
+      "objectives": [
+        "Use the main axis and cross axis with confidence",
+        "Align and distribute space with justify-content and align-items",
+        "Wrap items gracefully with flex-wrap and flex-grow",
+        "Build the navbar, toolbar and centering patterns every site needs"
+      ],
+      "prerequisites": [
+        "responsive"
+      ],
+      "concepts": [
+        "Main & cross axis",
+        "flex-direction",
+        "justify-content",
+        "align-items",
+        "gap",
+        "flex-wrap",
+        "flex-grow",
+        "Centering patterns",
+        "Navbar pattern"
+      ],
+      "outcomes": [
+        "You can build navbars, toolbars and perfectly centered sections from scratch."
+      ],
+      "resources": [
+        {
+          "label": "MDN — Flexbox",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox"
+        },
+        {
+          "label": "MDN — Grids",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grids"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-flexbox"
+      ],
+      "projectIds": [
+        "restaurant-site",
+        "product-landing"
+      ],
+      "nextModule": "grid",
+      "lessons": [
+        {
+          "id": "fg-1",
+          "title": "Flexbox: One-Dimensional Layout",
+          "minutes": 35,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Flexbox** arranges items in *one direction* — a row or a column — and shines at distributing space and aligning items within it. Navigation bars, button groups, centered heroes, media rows: all Flexbox territory."
+            },
+            {
+              "type": "infographic",
+              "id": "flexbox-axes",
+              "title": "Main Axis vs Cross Axis",
+              "caption": "justify-content works along the main axis; align-items across it."
+            },
+            {
+              "type": "infographic",
+              "id": "flexbox-align",
+              "title": "justify-content in Action",
+              "caption": "The four values you will use in 95% of cases."
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "caption": "The navbar pattern every site needs",
+              "code": ".navbar {\n  display: flex;\n  align-items: center;      /* vertical centering, finally easy */\n  justify-content: space-between;\n  gap: 2rem;\n}\n\n.nav-links {\n  display: flex;\n  gap: 1.5rem;\n}"
+            },
+            {
+              "type": "text",
+              "text": "Notice what is *absent*: floats, inline-block hacks, negative margins. `space-between` pins the brand left and links right; `align-items: center` aligns them vertically even at different heights; `gap` spaces children without margins-on-every-child bookkeeping."
+            },
+            {
+              "type": "heading",
+              "text": "flex-wrap and the flexible item"
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "code": ".toolbar {\n  display: flex;\n  flex-wrap: wrap;      /* items move to a new line instead of overflowing */\n  gap: 0.75rem;\n}\n\n.grow {\n  flex: 1;              /* absorb leftover space (search bars, spacers) */\n}"
+            },
+            {
+              "type": "text",
+              "text": "By default flex items shrink to fit one line. `flex-wrap: wrap` lets them flow to the next line — an easy responsive behaviour for toolbars and tag lists. `flex: 1` makes an item grow to absorb free space: the classic trick for making a search input fill the remaining navbar width."
+            },
+            {
+              "type": "tryit",
+              "title": "Center anything, both axes",
+              "steps": [
+                "Create a div.parent 300px tall with border, containing one div.child.",
+                "Apply display:flex; align-items:center; justify-content:center to .parent.",
+                "Resize .child — it stays perfectly centered both ways."
+              ],
+              "expected": "Perfect two-axis centering with three lines, no absolute positioning."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Flexbox = one direction: rows or columns.",
+                "justify-content → main axis. align-items → cross axis. gap → spacing.",
+                "flex-wrap: wrap for graceful overflow; flex:1 to absorb space.",
+                "Three-line perfect centering: flex + align-items + justify-content."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "CSS-Tricks — Complete guide to Flexbox",
+                  "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "number": 6,
+      "title": "CSS Grid",
+      "tagline": "The two-dimensional layout engine — page scaffolds, galleries and card grids.",
+      "difficulty": "Intermediate",
+      "hours": 5,
+      "icon": "LayoutGrid",
+      "objectives": [
+        "Define grids with grid-template-columns, rows and areas",
+        "Use repeat, minmax and 1fr for fluid, responsive columns",
+        "Span items across cells and control gaps",
+        "Build card galleries and page scaffolds without media queries"
+      ],
+      "prerequisites": [
+        "flexbox"
+      ],
+      "concepts": [
+        "Grid rows & columns",
+        "grid-template-areas",
+        "repeat & 1fr",
+        "minmax",
+        "auto-fit",
+        "Gaps",
+        "Spanning",
+        "Page scaffold pattern"
+      ],
+      "outcomes": [
+        "You can build responsive card grids and multi-region page scaffolds that need almost no media queries."
+      ],
+      "resources": [
+        {
+          "label": "MDN — Grids",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grids"
+        },
+        {
+          "label": "CSS-Tricks — Complete guide to Grid",
+          "url": "https://css-tricks.com/snippets/css/complete-guide-grid/"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-grid"
+      ],
+      "projectIds": [
+        "product-landing",
+        "portfolio",
+        "business-site"
+      ],
+      "nextModule": "javascript",
+      "lessons": [
+        {
+          "id": "fg-2",
+          "title": "Grid: Two-Dimensional Layout",
+          "minutes": 35,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**CSS Grid** lays content out in *rows and columns at the same time*. You define the structure once and place items into it. Page scaffolds, photo galleries, dashboards and card collections are natural Grid work."
+            },
+            {
+              "type": "infographic",
+              "id": "grid-structure",
+              "title": "Grid Structure: Rows, Columns, Gaps, Spans",
+              "caption": "Design the lattice first, drop content in second."
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "caption": "The responsive card grid used across WDLE itself",
+              "code": ".card-grid {\n  display: grid;\n  gap: 1.5rem;\n  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));\n}"
+            },
+            {
+              "type": "text",
+              "text": "Read `repeat(auto-fit, minmax(260px, 1fr))` as: *create as many columns as fit, each at least 260px wide, sharing space equally*. This single line is responsive with **zero media queries** — columns collapse automatically as the viewport narrows. It is the highest-value one-liner in beginner CSS."
+            },
+            {
+              "type": "heading",
+              "text": "A classic page scaffold"
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "code": ".page {\n  display: grid;\n  grid-template-columns: 1fr 3fr;\n  grid-template-areas:\n    \"header header\"\n    \"side   main\"\n    \"footer footer\";\n  gap: 1rem;\n}\n.page > header { grid-area: header; }\n.page > aside  { grid-area: side; }\n.page > main   { grid-area: main; }\n.page > footer { grid-area: footer; }\n\n@media (max-width: 768px) {\n  .page {\n    grid-template-columns: 1fr;\n    grid-template-areas: \"header\" \"main\" \"side\" \"footer\";\n  }\n}"
+            },
+            {
+              "type": "text",
+              "text": "`grid-template-areas` lets you *draw* the layout with words — instantly readable — and rearrange it at another breakpoint by redrawing the same map. Content order stays unchanged in the HTML; only the visual arrangement changes."
+            },
+            {
+              "type": "heading",
+              "text": "Flexbox or Grid? The honest rule"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Situation",
+                "Reach for",
+                "Why"
+              ],
+              "rows": [
+                [
+                  "Navbar / toolbar / button row",
+                  "Flexbox",
+                  "Single axis, content-driven"
+                ],
+                [
+                  "Card gallery / page scaffold",
+                  "Grid",
+                  "Two dimensions, structure-driven"
+                ],
+                [
+                  "Centering one thing",
+                  "Flexbox",
+                  "Fastest, fewest lines"
+                ],
+                [
+                  "Aligning items in rows AND columns",
+                  "Grid",
+                  "That is its definition"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "They work together",
+              "text": "Professional pages use Grid for the macro layout and Flexbox *inside* each component. WDLE's own pages do exactly this: Grid arranges sections, Flexbox aligns each card's content."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Grid = rows + columns defined up front.",
+                "repeat(auto-fit, minmax(260px, 1fr)) = auto-responsive cards.",
+                "grid-template-areas draws layouts in words.",
+                "Flexbox for components, Grid for page structure — together."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "CSS-Tricks — Complete guide to Grid",
+                  "url": "https://css-tricks.com/snippets/css/complete-guide-grid/"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "javascript",
+      "number": 7,
+      "title": "JavaScript Fundamentals",
+      "tagline": "The programming language of the browser — logic, data and behaviour.",
+      "difficulty": "Intermediate",
+      "hours": 20,
+      "icon": "Braces",
+      "objectives": [
+        "Store and transform data with variables, types and operators",
+        "Make decisions with conditions and repeat work with loops",
+        "Organise logic into reusable functions and understand scope",
+        "Work with arrays and objects — the two structures behind all real data",
+        "Use strict equality and avoid the classic beginner traps"
+      ],
+      "prerequisites": [
+        "css3"
+      ],
+      "concepts": [
+        "Variables",
+        "Data types",
+        "Operators",
+        "Type conversion",
+        "Conditions",
+        "Loops",
+        "Functions",
+        "Scope",
+        "Arrays",
+        "Objects",
+        "Error handling",
+        "Browser JS vs Node.js",
+        "Equality",
+        "Common mistakes"
+      ],
+      "outcomes": [
+        "You can write programs that make decisions, process lists of data, and produce correct output — the foundation for DOM work."
+      ],
+      "resources": [
+        {
+          "label": "javascript.info — The modern tutorial",
+          "url": "https://javascript.info"
+        },
+        {
+          "label": "MDN — JavaScript first steps",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-js"
+      ],
+      "projectIds": [
+        "event-registration",
+        "product-landing",
+        "portfolio"
+      ],
+      "nextModule": "dom",
+      "lessons": [
+        {
+          "id": "js-1",
+          "title": "Variables, Types & Decisions",
+          "minutes": 40,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**JavaScript** is a full programming language that runs in the browser (and on servers via Node.js). HTML is structure and CSS is appearance, but behaviour — what happens when you click, submit, scroll — is JavaScript. This module builds your core programming muscles that every later topic depends on."
+            },
+            {
+              "type": "infographic",
+              "id": "js-engine",
+              "title": "HTML + CSS + JS = One House",
+              "caption": "The skeleton, the skin, and the muscles that react."
+            },
+            {
+              "type": "heading",
+              "text": "Variables: three ways, one best way"
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "caption": "Modern variable declarations",
+              "code": "const name = \"Asha\";      // cannot be reassigned — your default\nlet score = 0;             // use let when the value must change\nvar old = \"avoid\";         // legacy style — do not use in new code"
+            },
+            {
+              "type": "text",
+              "text": "Rule: **use `const` by default**; switch to `let` only when you truly reassign. This single habit eliminates a whole class of accidental-variable bugs. `var` belongs to old tutorials and legacy code — you will meet it when reading older projects, but you should not write it."
+            },
+            {
+              "type": "infographic",
+              "id": "data-types",
+              "title": "Data Types at a Glance",
+              "caption": "Five primitives plus arrays and objects cover everything you need."
+            },
+            {
+              "type": "heading",
+              "text": "Decisions with if / else"
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "code": "const marks = 72;\n\nif (marks >= 75) {\n  console.log(\"Distinction\");\n} else if (marks >= 60) {\n  console.log(\"First class\");\n} else {\n  console.log(\"Keep practising\");\n}"
+            },
+            {
+              "type": "text",
+              "text": "Conditions check boolean expressions and branch. Note `>=` (comparison operator) versus `=` (assignment) — mixing them is the classic typo that assigns instead of compares, and strict mode + `===` habits help you catch it."
+            },
+            {
+              "type": "infographic",
+              "id": "equality",
+              "title": "== vs === — The Safer Choice",
+              "caption": "Always use triple equals; let type mismatches fail loudly."
+            },
+            {
+              "type": "callout",
+              "variant": "mistake",
+              "title": "The assignment-in-condition trap",
+              "text": "if (x = 5) assigns 5 to x and is always truthy. You meant if (x === 5). When a condition behaves oddly, first check that you used === and not =."
+            },
+            {
+              "type": "heading",
+              "text": "Loops: repeating without copy-paste"
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "code": "const subjects = [\"HTML\", \"CSS\", \"JS\", \"Git\"];\n\n// for-of: best when you just need each item\nfor (const subject of subjects) {\n  console.log(`I am learning ${subject}`);\n}\n\n// classic for: when you need the index\nfor (let i = 0; i < subjects.length; i++) {\n  console.log(i + 1 + \". \" + subjects[i]);\n}"
+            },
+            {
+              "type": "tryit",
+              "title": "Run your first programs",
+              "steps": [
+                "Press F12 in Chrome → Console tab.",
+                "Paste the if/else example; change marks and re-run.",
+                "Paste the loop; add a subject to the array and re-run.",
+                "Try typeof 42, typeof \"hi\", typeof [1,2] in the console."
+              ],
+              "expected": "Console output you control by editing values — your first taste of programming feedback loops."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "const by default, let when reassigning, never var.",
+                "Five primitives + array + object cover all beginner data.",
+                "=== everywhere; == silently converts types.",
+                "for-of for items, classic for when you need the index."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "javascript.info — Variables",
+                  "url": "https://javascript.info/variables"
+                },
+                {
+                  "label": "MDN — Making decisions",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/conditionals"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "js-2",
+          "title": "Functions, Arrays & Objects",
+          "minutes": 40,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **function** is a named, reusable block of logic. **Arrays** hold ordered lists; **objects** hold labelled data. Real applications are built by passing arrays of objects through functions — this lesson is the exact shape of that idea."
+            },
+            {
+              "type": "heading",
+              "text": "Functions"
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "code": "// arrow function — modern default\nconst greet = (name) => {\n  return `Welcome, ${name}!`;\n};\n\n// shorter body form (implicit return)\nconst double = (n) => n * 2;\n\ngreet(\"Asha\");    // \"Welcome, Asha!\"\ndouble(21);       // 42"
+            },
+            {
+              "type": "text",
+              "text": "Functions take **parameters** (here `name`, `n`), do work, and **return** a value. Once written, a function is a verb you can reuse anywhere. If you copy-paste the same three lines twice, extract them into a function instead — that instinct scales to professional codebases."
+            },
+            {
+              "type": "heading",
+              "text": "Arrays and their everyday methods"
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "code": "const marks = [78, 92, 65, 88];\n\nmarks.length;                 // 4\nmarks[0];                     // 78  (index starts at 0!)\n\nmarks.push(95);               // add at end → [78,92,65,88,95]\nmarks.includes(92);           // true\n\nconst above70 = marks.filter((m) => m > 70);   // [78,92,88]\nconst doubled = marks.map((m) => m * 2);       // transform each\nconst total    = marks.reduce((sum, m) => sum + m, 0); // 415"
+            },
+            {
+              "type": "text",
+              "text": "`filter`, `map` and `reduce` are the trio you will use constantly: filter keeps items passing a test, map transforms every item, reduce folds the list into one value. They *return new arrays/values* rather than mutating — a safer style."
+            },
+            {
+              "type": "heading",
+              "text": "Objects: labelled data"
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "code": "const student = {\n  name: \"Asha Verma\",\n  year: 1,\n  skills: [\"HTML\", \"CSS\"],\n  introduce() {\n    return `Hi, I'm ${this.name}, year ${this.year}.`;\n  },\n};\n\nstudent.name;             // dot access\nstudent[\"year\"];          // bracket access\nstudent.skills.push(\"JS\");"
+            },
+            {
+              "type": "text",
+              "text": "An array of objects — `const students = [ {...}, {...} ]` — is how nearly all real data looks (users, products, posts). Practice navigating it: `students[0].skills[1]` is \"the second skill of the first student\"."
+            },
+            {
+              "type": "heading",
+              "text": "Scope and basic error handling"
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "code": "let total = 0;              // outer scope\n\nconst addPoints = (points) => {\n  const bonus = points > 90 ? 5 : 0;   // inner scope only\n  total += points + bonus;             // can read outer\n};\n\ntry {\n  JSON.parse(\"not json\");\n} catch (error) {\n  console.log(\"Caught:\", error.message);\n}"
+            },
+            {
+              "type": "text",
+              "text": "Variables exist inside the block where they are declared. Inner scopes can read outer variables; outer scopes cannot see inner ones. `try/catch` lets your program recover from runtime errors instead of crashing — used later for fetch calls."
+            },
+            {
+              "type": "interview",
+              "questions": [
+                {
+                  "q": "Difference between let and const?",
+                  "a": "const binds the name permanently (reassignment throws); let allows reassignment. Both are block-scoped, unlike var."
+                },
+                {
+                  "q": "What do map, filter and reduce do?",
+                  "a": "map transforms each item into a new array; filter keeps items passing a test; reduce folds the array into a single accumulated value."
+                },
+                {
+                  "q": "Why prefer === over ==?",
+                  "a": "== converts operand types before comparing, producing surprising results like \"5\" == 5 being true; === checks type and value with no conversion."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Functions package logic for reuse; arrow syntax is the modern default.",
+                "Arrays: push, includes, filter, map, reduce.",
+                "Objects label data; arrays of objects are the universal data shape.",
+                "Scope: inner sees outer, not vice versa. try/catch survives errors."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "javascript.info — Functions",
+                  "url": "https://javascript.info/function-basics"
+                },
+                {
+                  "label": "MDN — Arrays",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Arrays"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dom",
+      "number": 8,
+      "title": "DOM Manipulation",
+      "tagline": "Where JavaScript meets the page — select, change, create, and react.",
+      "difficulty": "Intermediate",
+      "hours": 12,
+      "icon": "MousePointerClick",
+      "objectives": [
+        "Explain what the DOM is and how it mirrors your HTML",
+        "Select elements with querySelector and querySelectorAll",
+        "Read and change text, attributes, classes and styles",
+        "Create and remove elements dynamically",
+        "Attach event listeners and build genuinely interactive pages"
+      ],
+      "prerequisites": [
+        "javascript"
+      ],
+      "concepts": [
+        "What the DOM is",
+        "Selecting elements",
+        "textContent",
+        "classList",
+        "Creating elements",
+        "Event listeners",
+        "Click events",
+        "Keyboard events",
+        "Debugging in DevTools"
+      ],
+      "outcomes": [
+        "You can build counters, toggles, to-do logic and tabbed UIs — the interactive half of front-end work."
+      ],
+      "resources": [
+        {
+          "label": "MDN — Manipulating documents",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Manipulating_documents"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-dom"
+      ],
+      "projectIds": [
+        "event-registration",
+        "product-landing",
+        "portfolio"
+      ],
+      "nextModule": "forms",
+      "lessons": [
+        {
+          "id": "dom-1",
+          "title": "Selecting & Changing Elements",
+          "minutes": 35,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "When the browser parses your HTML it builds the **DOM (Document Object Model)** — a live tree of objects. Change an object and the page updates instantly. JavaScript reaches the page through `document`, the entry point of that tree."
+            },
+            {
+              "type": "infographic",
+              "id": "dom-tree",
+              "title": "The DOM Tree",
+              "caption": "Your HTML as a family tree that JavaScript can walk and edit."
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "caption": "The two selectors you need 90% of the time",
+              "code": "const title  = document.querySelector('#title');     // first match of any CSS selector\nconst cards  = document.querySelectorAll('.card');    // all matches (a NodeList)\n\ntitle.textContent = 'New heading!';\ntitle.classList.add('highlight');\ntitle.style.color = '#2563eb';    // inline style — prefer classes when possible"
+            },
+            {
+              "type": "text",
+              "text": "`querySelector` accepts *any* CSS selector — ids, classes, compound selectors like `.card h3`. `textContent` reads or replaces text safely (never use `innerHTML` with user-provided data — it is an injection risk). `classList` is the professional way to change appearance: toggle classes, and let CSS decide the visuals."
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "code": "// creating and removing elements\nconst list = document.querySelector('#task-list');\n\nconst li = document.createElement('li');\nli.textContent = 'Finish HTML module';\nli.classList.add('task');\nlist.appendChild(li);            // add to page\n\nli.remove();                     // and away"
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "classList > style",
+              "text": "element.style.color works but scatters design logic across JS. Prefer classList.toggle('done') with a .done { … } rule: CSS owns appearance, JS owns state. That separation keeps code maintainable."
+            },
+            {
+              "type": "tryit",
+              "title": "Edit this very page",
+              "steps": [
+                "Press F12 → Console on any website (your own, not others').",
+                "Run: document.querySelector('h1').textContent = 'Hello from JS!';",
+                "Run: document.querySelector('h1').style.color = 'crimson';",
+                "Refresh to restore — you were editing the live DOM, not the file."
+              ],
+              "expected": "The page heading changes instantly — proof the DOM is live and JS-controlled."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "DOM = live tree of the page; document is the entry point.",
+                "querySelector / querySelectorAll find elements via CSS selectors.",
+                "textContent for text; classList for appearance; appendChild/remove for structure.",
+                "Prefer toggling classes over inline styles."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — Introduction to events",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "dom-2",
+          "title": "Events & Interactive Patterns",
+          "minutes": 35,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Events** are the browser telling you something happened: a click, a keypress, a form submission. `addEventListener` connects an event to a function — the heartbeat of every interactive page."
+            },
+            {
+              "type": "infographic",
+              "id": "event-flow",
+              "title": "The 4-Step Event Flow",
+              "caption": "User acts → browser fires → your listener runs → the page updates."
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "caption": "A complete interactive counter in ~15 lines",
+              "code": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"UTF-8\" /><title>Counter</title></head>\n<body>\n  <h2 id=\"count\">0</h2>\n  <button id=\"plus\">+1</button>\n  <button id=\"reset\">Reset</button>\n  <script>\n    let count = 0;\n    const label = document.querySelector('#count');\n\n    document.querySelector('#plus').addEventListener('click', () => {\n      count++;\n      label.textContent = count;\n    });\n\n    document.querySelector('#reset').addEventListener('click', () => {\n      count = 0;\n      label.textContent = count;\n    });\n  </script>\n</body>\n</html>"
+            },
+            {
+              "type": "text",
+              "text": "State (the `count` variable) lives in JavaScript; the DOM only *displays* it. This pattern — **state → render** — underlies every interactive feature you will ever build, including React apps later."
+            },
+            {
+              "type": "heading",
+              "text": "Common events you will use"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Event",
+                "Fires when",
+                "Typical use"
+              ],
+              "rows": [
+                [
+                  "click",
+                  "Element is clicked",
+                  "Buttons, cards, toggles"
+                ],
+                [
+                  "input",
+                  "Value changes as typing",
+                  "Live search, character counts"
+                ],
+                [
+                  "change",
+                  "Value committed (select, checkbox)",
+                  "Filters, settings"
+                ],
+                [
+                  "submit",
+                  "Form is submitted",
+                  "Validation before sending"
+                ],
+                [
+                  "keydown",
+                  "Key pressed",
+                  "Escape closes modal, Enter submits"
+                ],
+                [
+                  "DOMContentLoaded",
+                  "HTML fully parsed",
+                  "Safe moment to run setup code"
+                ]
+              ]
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "code": "// keyboard: close a modal with Escape\ndocument.addEventListener('keydown', (event) => {\n  if (event.key === 'Escape') {\n    modal.classList.add('hidden');\n  }\n});"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Script position matters",
+              "text": "If your script runs before the HTML exists, querySelector returns null and .addEventListener crashes. Put <script> at the end of <body>, or wrap setup in document.addEventListener('DOMContentLoaded', …)."
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "button.onclick = alert('hi')",
+                  "right": "button.addEventListener('click', () => alert('hi'))",
+                  "why": "onclick = alert(...) calls immediately (the () runs it) and supports only one handler."
+                },
+                {
+                  "wrong": "Attaching listeners in a loop to many elements one by one",
+                  "right": "Attach ONE listener to the parent and read event.target",
+                  "why": "Event delegation is simpler and faster — the parent hears clicks from all children."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "points": [
+                "addEventListener(event, handler) is the universal interaction hook.",
+                "Keep state in variables; update the DOM after every change.",
+                "input/change/submit/keydown cover most student needs.",
+                "Scripts need the HTML to exist — end of body or DOMContentLoaded."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — addEventListener",
+                  "url": "https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "number": 9,
+      "title": "Forms & Validation",
+      "tagline": "Collect input honestly — accessible fields, clear errors, no false security.",
+      "difficulty": "Intermediate",
+      "hours": 8,
+      "icon": "ClipboardCheck",
+      "objectives": [
+        "Build forms with correct label/input associations",
+        "Use built-in HTML validation (required, type, pattern, min/max)",
+        "Show accessible error feedback and style invalid states",
+        "Handle submit with JS and explain why server-side validation is essential"
+      ],
+      "prerequisites": [
+        "dom"
+      ],
+      "concepts": [
+        "Form structure",
+        "Labels & inputs",
+        "Required fields",
+        "email/tel fields",
+        "Input types",
+        "Client-side validation",
+        "Error messages",
+        "Accessible feedback",
+        "Submission basics",
+        "Server-side necessity"
+      ],
+      "outcomes": [
+        "Your forms guide users to correct input with clear, accessible errors — and never pretend frontend checks are security."
+      ],
+      "resources": [
+        {
+          "label": "MDN — Client-side form validation",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-forms"
+      ],
+      "projectIds": [
+        "event-registration",
+        "product-landing",
+        "ngo-site"
+      ],
+      "nextModule": "git",
+      "lessons": [
+        {
+          "id": "form-1",
+          "title": "Accessible Forms & Client Validation",
+          "minutes": 35,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A form is a conversation with your user. Bad forms lose data and users; good forms anticipate mistakes and guide gently. Two pillars: **structure** (labels tied to inputs) and **validation** (helpful, early feedback)."
+            },
+            {
+              "type": "infographic",
+              "id": "form-validation",
+              "title": "The Validation Flow",
+              "caption": "Check early and kindly on the client — and always again on the server."
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "caption": "Custom submit handling with accessible errors",
+              "code": "<form id=\"signup\" novalidate>\n  <label for=\"email\">Email</label>\n  <input id=\"email\" name=\"email\" type=\"email\" required\n         aria-describedby=\"email-error\" />\n  <p id=\"email-error\" class=\"error\" role=\"alert\" hidden></p>\n  <button type=\"submit\">Sign up</button>\n</form>"
+            },
+            {
+              "type": "code",
+              "language": "javascript",
+              "code": "const form  = document.querySelector('#signup');\nconst email = document.querySelector('#email');\nconst err   = document.querySelector('#email-error');\n\nform.addEventListener('submit', (event) => {\n  event.preventDefault();                    // stop the page reload for now\n  const value = email.value.trim();\n  const ok = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(value);\n\n  if (!ok) {\n    err.textContent = 'Please enter a valid email like name@example.com';\n    err.hidden = false;\n    email.setAttribute('aria-invalid', 'true');\n    email.focus();\n  } else {\n    err.hidden = true;\n    email.removeAttribute('aria-invalid');\n    form.submit();                           // hand over to real submission\n  }\n});"
+            },
+            {
+              "type": "text",
+              "text": "Walk through the accessibility decisions: the label is tied by `for`/`id`; `aria-describedby` connects the input to its error text; `role=\"alert\"` makes screen readers announce the error immediately; focus moves to the invalid field. None of this is decoration — it is the difference between a form that works for everyone and one that silently fails."
+            },
+            {
+              "type": "heading",
+              "text": "Styling validity with CSS"
+            },
+            {
+              "type": "code",
+              "language": "css",
+              "code": "input:user-invalid {\n  border-color: #ef4444;\n}\n\n.error {\n  color: #ef4444;\n  font-size: 0.875rem;\n  margin-top: 0.25rem;\n}"
+            },
+            {
+              "type": "callout",
+              "variant": "mistake",
+              "title": "Relying on frontend checks alone",
+              "text": "Disable JavaScript and every line of your JS validation vanishes. Frontend validation is user experience; server validation is correctness and security. Say this in your viva — examiners ask it."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Every input gets a label (for/id) and a name.",
+                "Built-in types (email, tel, number) give free validation + better keyboards.",
+                "Announce errors accessibly: role=alert, aria-describedby, move focus.",
+                "Frontend validation = UX. Server validation = security."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "web.dev — Forms best practices",
+                  "url": "https://web.dev/learn/forms"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "git",
+      "number": 10,
+      "title": "Git",
+      "tagline": "Version control — a time machine and safety net for every project you build.",
+      "difficulty": "Beginner",
+      "hours": 6,
+      "icon": "GitBranch",
+      "objectives": [
+        "Explain why version control matters and how Git thinks",
+        "Install and configure Git with your name and email",
+        "Track work through working directory → staging → commits",
+        "Use status, add, commit, log, branch and switch daily",
+        "Create branches to develop features without breaking main"
+      ],
+      "prerequisites": [],
+      "concepts": [
+        "Version control concepts",
+        "Installation & config",
+        "Repositories",
+        "Three areas",
+        "status/add/commit/log",
+        "Branches",
+        "switch",
+        "Safe beginner workflows"
+      ],
+      "outcomes": [
+        "You can record project history confidently and experiment safely on branches."
+      ],
+      "resources": [
+        {
+          "label": "Pro Git book (official, free)",
+          "url": "https://git-scm.com/book/en/v2"
+        },
+        {
+          "label": "Git documentation",
+          "url": "https://git-scm.com/docs"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-git"
+      ],
+      "projectIds": [
+        "portfolio",
+        "business-site",
+        "ngo-site"
+      ],
+      "nextModule": "github",
+      "lessons": [
+        {
+          "id": "git-1",
+          "title": "Why Git & How It Thinks",
+          "minutes": 30,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Have you ever saved `index.html`, `index-final.html`, `index-FINAL-v2.html`? **Version control** solves exactly that chaos. **Git** records snapshots (commits) of your project so you can look back, undo mistakes, and collaborate without overwriting each other. It runs on your computer — no internet needed — and GitHub (next module) is where that history gets backed up online."
+            },
+            {
+              "type": "heading",
+              "text": "Install and configure once"
+            },
+            {
+              "type": "code",
+              "language": "bash",
+              "caption": "Windows: git-scm.com installer → Next through defaults. Verify in any terminal:",
+              "code": "git --version\n\ngit config --global user.name \"Asha Verma\"\ngit config --global user.email \"asha@example.com\"\ngit config --global init.defaultBranch main"
+            },
+            {
+              "type": "text",
+              "text": "Your name and email are stamped into every commit you make — on team projects this is how work is attributed. `init.defaultBranch main` follows the modern default branch name."
+            },
+            {
+              "type": "infographic",
+              "id": "git-areas",
+              "title": "Git's Three Areas + GitHub",
+              "caption": "Your files travel: edit → git add → git commit → git push. Git status tells you where everything stands."
+            },
+            {
+              "type": "heading",
+              "text": "Your first repository"
+            },
+            {
+              "type": "code",
+              "language": "bash",
+              "code": "cd my-first-site\ngit init                 # start tracking this folder\ngit status               # untracked files shown in red\ngit add index.html       # stage one file (or: git add . for all)\ngit status               # staged files shown in green\ngit commit -m \"Add first page with heading and paragraph\"\ngit log --oneline        # your history, newest first"
+            },
+            {
+              "type": "text",
+              "text": "The three-area picture is the mental model: edits in the **working directory** are invisible to history until you **stage** them (`git add`) and **commit** them (a permanent snapshot with a message). `git status` is your always-safe command — it changes nothing, only reports. When confused, run `git status` first."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Commit messages that help future-you",
+              "text": "Write messages that finish the sentence “If applied, this commit will…”. Good: “Add contact form validation”, “Fix broken image path on events page”. Bad: “update”, “changes”, “asdf”. In six weeks, good messages are the only notes you will have."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Git = local snapshots; GitHub = cloud backup of that history.",
+                "Flow: edit → git add (stage) → git commit (snapshot).",
+                "git status is the safe, always-helpful command.",
+                "Messages describe what changed and why, briefly."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "Git — Book ch.1 Getting started",
+                  "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "git-2",
+          "title": "Branches & Safe Workflows",
+          "minutes": 30,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **branch** is a parallel timeline. `main` holds your stable, working project; feature branches hold experiments. When the experiment works, you merge it back. Nothing on main ever breaks while you explore — that is the entire point."
+            },
+            {
+              "type": "infographic",
+              "id": "git-branch",
+              "title": "How Branching Works",
+              "caption": "Branch out, commit freely, merge back when it works."
+            },
+            {
+              "type": "code",
+              "language": "bash",
+              "code": "git branch                       # list branches (* marks current)\ngit switch -c dark-mode          # create + switch to a new branch\n# ...make changes, add, commit as usual...\ngit switch main                  # back to stable — your experiment vanished from view, not lost\ngit switch dark-mode             # and back again\ngit merge dark-mode              # on main: bring the feature in\ngit branch -d dark-mode          # clean up the merged branch"
+            },
+            {
+              "type": "text",
+              "text": "A beginner-safe workflow for every project: 1) commit early and often on your branch; 2) one idea per branch (a branch named `dark-mode` should only do dark mode); 3) merge only when the feature works; 4) never commit files with passwords or personal data."
+            },
+            {
+              "type": "heading",
+              "text": "The .gitignore file"
+            },
+            {
+              "type": "code",
+              "language": "bash",
+              "caption": ".gitignore — patterns Git should never track",
+              "code": "node_modules/\n.DS_Store\n.env\n*.log"
+            },
+            {
+              "type": "text",
+              "text": "Some files never belong in history: dependencies (`node_modules/`, re-installable via npm), machine files, `.env` secrets, logs. Adding them to `.gitignore` keeps repositories small and safe. Create it in your project root before your first commit."
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "Committing node_modules to the repo",
+                  "right": "Add node_modules/ to .gitignore",
+                  "why": "Thousands of files bloat history; anyone can rebuild them from package.json."
+                },
+                {
+                  "wrong": "One giant commit at project end: “finished everything”",
+                  "right": "Small commits per feature/fix",
+                  "why": "Small commits are reviewable, revertable, and tell a story."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Branch = safe parallel timeline; merge when it works.",
+                "switch -c creates; switch moves; merge combines; -d cleans up.",
+                ".gitignore keeps dependencies, secrets and junk out of history.",
+                "Commit small, commit often, one idea per commit."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "Git — Book ch.2 Basics",
+                  "url": "https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "number": 11,
+      "title": "GitHub",
+      "tagline": "Put your work online — backup, portfolio, and the door to collaboration.",
+      "difficulty": "Beginner",
+      "hours": 5,
+      "icon": "Github",
+      "objectives": [
+        "Create a GitHub account and understand public vs private repositories",
+        "Connect a local repository to a remote and push",
+        "Clone existing projects and pull updates",
+        "Open and review pull requests; handle simple conflicts",
+        "Write a README that makes your project understandable"
+      ],
+      "prerequisites": [
+        "git"
+      ],
+      "concepts": [
+        "Account & repositories",
+        "remote add origin",
+        "push & pull",
+        "clone",
+        "Pull requests",
+        "Merge conflicts",
+        "README",
+        "Public vs private"
+      ],
+      "outcomes": [
+        "Your projects live on GitHub with clear READMEs — visible to evaluators and future employers."
+      ],
+      "resources": [
+        {
+          "label": "GitHub Docs — Get started",
+          "url": "https://docs.github.com/en/get-started"
+        },
+        {
+          "label": "GitHub Skills (interactive)",
+          "url": "https://skills.github.com"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-github"
+      ],
+      "projectIds": [
+        "portfolio",
+        "ngo-site",
+        "startup-landing"
+      ],
+      "nextModule": "deployment",
+      "lessons": [
+        {
+          "id": "gh-1",
+          "title": "Remotes: Push, Pull, Clone",
+          "minutes": 30,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**GitHub** hosts your Git repositories in the cloud. Beyond backup, it is the portfolio employers actually read and the collaboration space for teams. A repository on GitHub is called a **remote**; your machine's copy is local; the conversation between them is push and pull."
+            },
+            {
+              "type": "code",
+              "language": "bash",
+              "caption": "Connect an existing local project (after creating an empty repo on github.com)",
+              "code": "git remote add origin https://github.com/<username>/my-first-site.git\ngit remote -v                 # confirm the connection\ngit push -u origin main       # first push; -u remembers the pairing\ngit push                      # every later save-to-cloud"
+            },
+            {
+              "type": "infographic",
+              "id": "git-areas",
+              "title": "The Full Round Trip",
+              "caption": "add → commit live locally; push sends to GitHub; pull brings others' work down."
+            },
+            {
+              "type": "text",
+              "text": "**Public** repositories are visible to everyone — right choice for portfolios and course projects. **Private** ones are visible only to you and people you invite — right for anything unpublished or sensitive. You can flip visibility later in settings."
+            },
+            {
+              "type": "code",
+              "language": "bash",
+              "caption": "Getting other people's work",
+              "code": "git clone https://github.com/<username>/project.git   # download a full copy\ngit pull                                              # fetch + merge latest changes"
+            },
+            {
+              "type": "heading",
+              "text": "Pull requests and conflicts"
+            },
+            {
+              "type": "text",
+              "text": "On GitHub, a **pull request (PR)** proposes merging one branch into another and shows the exact differences — the standard way teams review work, even solo students doing it for practice. A **merge conflict** happens when two branches edit the same lines differently; Git marks the file with `<<<<<<<`, `=======`, `>>>>>>>` and asks you to choose. Edit the file to the version you want, `git add`, and commit. Conflicts are normal, not failures — slow down and read the markers."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Never commit secrets",
+              "text": "Once pushed to a public repo, consider any password/API key public forever (history keeps it). Use .env + .gitignore, and rotate any key you accidentally push."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "remote add origin links local ↔ GitHub; push uploads, pull downloads.",
+                "Public repos = portfolio; private = sensitive work.",
+                "PRs are review proposals; conflicts are normal and readable.",
+                "README is your project's front door — write it for strangers."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "GitHub Docs — About remote repositories",
+                  "url": "https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deployment",
+      "number": 12,
+      "title": "Website Deployment",
+      "tagline": "Ship it — from files on your laptop to a real URL anyone can visit.",
+      "difficulty": "Intermediate",
+      "hours": 8,
+      "icon": "Rocket",
+      "objectives": [
+        "Explain how local, Git, and production copies relate",
+        "Deploy a static site with GitHub Pages",
+        "Connect a repo to Vercel or Netlify for automatic deployments",
+        "Understand domains, DNS records and HTTPS at a beginner level",
+        "Verify a deployment and troubleshoot common failures"
+      ],
+      "prerequisites": [
+        "github"
+      ],
+      "concepts": [
+        "Local vs production",
+        "Build commands",
+        "GitHub Pages",
+        "Vercel",
+        "Netlify",
+        "Environment variables",
+        "Custom domains",
+        "DNS records",
+        "HTTPS",
+        "Deployment verification"
+      ],
+      "outcomes": [
+        "Every project you finish from now on can be deployed — a shareable URL for your CV."
+      ],
+      "resources": [
+        {
+          "label": "GitHub Pages docs",
+          "url": "https://docs.github.com/en/pages"
+        },
+        {
+          "label": "Vercel documentation",
+          "url": "https://vercel.com/docs"
+        },
+        {
+          "label": "Netlify docs",
+          "url": "https://docs.netlify.com"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-deployment"
+      ],
+      "projectIds": [
+        "portfolio",
+        "business-site",
+        "startup-landing"
+      ],
+      "nextModule": "portfolio",
+      "lessons": [
+        {
+          "id": "dep-1",
+          "title": "The Deployment Pipeline",
+          "minutes": 30,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A website is *deployed* when its files are copied to a server that answers public requests. Until then, your work only exists on your machine. The modern beginner pipeline is beautifully simple: push code to GitHub, connect the repo to a hosting platform, and every push deploys automatically."
+            },
+            {
+              "type": "infographic",
+              "id": "deploy-pipeline",
+              "title": "From Code to Live URL",
+              "caption": "Connect once — then every git push updates the live site."
+            },
+            {
+              "type": "heading",
+              "text": "GitHub Pages — your first deploy"
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Push your static site (HTML/CSS/JS at the repo root) to GitHub.",
+                "Repo → Settings → Pages → Source: 'Deploy from a branch'.",
+                "Choose branch `main`, folder `/ (root)`, Save.",
+                "Wait ~1 minute; the URL appears: https://username.github.io/repo-name/",
+                "Every future push to main redeploys automatically."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "mistake",
+              "title": "The classic GitHub Pages bug",
+              "text": "Pages serves your site UNDER a subpath (/repo-name/). Absolute paths like /images/me.jpg therefore 404. Use relative paths (images/me.jpg) in HTML/CSS, and check image case-sensitivity exactly."
+            },
+            {
+              "type": "heading",
+              "text": "Vercel and Netlify"
+            },
+            {
+              "type": "text",
+              "text": "Both platforms connect to your GitHub account, detect the framework, build on their servers, and publish — with HTTPS included free. For plain HTML sites there is no build step; for React apps built with Vite they run `npm run build` and publish the `dist` folder. Platform interfaces and free-tier limits change over time, so follow each platform's current official guide — links are in this module's resources."
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Sign up at the platform with your GitHub account.",
+                "Import the repository (grant access when asked).",
+                "Confirm the build settings it detects (framework, build command, output dir).",
+                "Deploy — you get a temporary *.vercel.app / *.netlify.app URL.",
+                "Test the live URL on your phone, not just your laptop."
+              ]
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Deploy = copy to a public server; GitHub Pages is the simplest start.",
+                "Pages URLs include a subpath — use relative asset paths.",
+                "Vercel/Netlify auto-deploy on every push; HTTPS is free.",
+                "Verify deployments on a real phone before declaring done."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "GitHub Pages — Quickstart",
+                  "url": "https://docs.github.com/en/pages/quickstart"
+                },
+                {
+                  "label": "Vercel — Deploy from Git",
+                  "url": "https://vercel.com/docs/deployments/git"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        },
+        {
+          "id": "dep-2",
+          "title": "Domains, DNS & Troubleshooting",
+          "minutes": 25,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **domain** (dsvv.ac.in) is a registered name pointing at your hosting. Registration (via a registrar) and hosting (GitHub Pages, Vercel, Netlify) are separate services you connect with DNS records. Platform dashboards change; the DNS concepts below are stable."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Record",
+                "What it does",
+                "Typical beginner use"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "Domain → IPv4 address",
+                  "Pointing to a server IP"
+                ],
+                [
+                  "CNAME",
+                  "Subdomain → another name",
+                  "www → your github.io page"
+                ],
+                [
+                  "TXT",
+                  "Verification text",
+                  "Proving domain ownership"
+                ],
+                [
+                  "NS",
+                  "Which nameservers are authoritative",
+                  "Set by your registrar"
+                ]
+              ]
+            },
+            {
+              "type": "infographic",
+              "id": "dns-flow",
+              "title": "DNS Refresher",
+              "caption": "Names resolve to numbers before anything loads — propagation can take minutes to 48 hours."
+            },
+            {
+              "type": "heading",
+              "text": "Deployment troubleshooting checklist"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Symptom",
+                "Likely cause",
+                "Fix"
+              ],
+              "rows": [
+                [
+                  "404 on the site",
+                  "Wrong branch/folder selected in Pages settings",
+                  "Check Settings → Pages source"
+                ],
+                [
+                  "Images 404 live but fine locally",
+                  "Absolute paths or case mismatch",
+                  "Use relative paths; match case exactly"
+                ],
+                [
+                  "Blank page after deploy (React)",
+                  "Build output folder wrong (dist vs build)",
+                  "Set publish directory per platform docs"
+                ],
+                [
+                  "CSS missing live",
+                  "Stylesheet path typo or case mismatch",
+                  "Open DevTools Network tab, check the 404 row"
+                ],
+                [
+                  "Custom domain not working",
+                  "DNS not propagated / wrong record",
+                  "Wait, then verify with dnschecker.org"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Update flow",
+              "text": "Fixed a bug? Commit → push → the platform rebuilds automatically. Watch the deploy log on the platform dashboard: green check = live, red X = read the error line — it names the file and problem 90% of the time."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Domain registration ≠ hosting; DNS records connect them.",
+                "CNAME for www subdomains; TXT for ownership checks.",
+                "404s live = path/case problems; read the Network tab.",
+                "Deploy logs tell you what failed — always check them."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "MDN — What is a domain name",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_domain_name"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "number": 13,
+      "title": "Portfolio Development",
+      "tagline": "Your best project IS a project — present your work honestly and professionally.",
+      "difficulty": "Advanced",
+      "hours": 10,
+      "icon": "User",
+      "objectives": [
+        "Plan portfolio content before writing any code",
+        "Structure the five essential portfolio sections",
+        "Present projects with honest, specific descriptions",
+        "Apply responsive, accessible design as first-class requirements",
+        "Deploy the portfolio and document it with a README"
+      ],
+      "prerequisites": [
+        "deployment"
+      ],
+      "concepts": [
+        "Planning",
+        "Project selection",
+        "Hero & about",
+        "Skills presentation",
+        "Project cards",
+        "Contact",
+        "Accessibility",
+        "Responsive",
+        "README",
+        "Honest representation"
+      ],
+      "outcomes": [
+        "A deployed, responsive, accessible portfolio you can hand to anyone as your professional introduction."
+      ],
+      "resources": [
+        {
+          "label": "web.dev — Learn accessibility",
+          "url": "https://web.dev/learn/accessibility"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-portfolio"
+      ],
+      "projectIds": [
+        "portfolio"
+      ],
+      "nextModule": "react",
+      "lessons": [
+        {
+          "id": "pf-1",
+          "title": "Planning & Building the Portfolio",
+          "minutes": 40,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Your portfolio is the first serious site where *you* are the client. Plan on paper before opening an editor: who is it for (faculty evaluators, internship reviewers), what should they learn about you in 60 seconds, and which 3–4 projects prove it. Quality of presentation beats quantity of projects — three well-documented projects outweigh eight unfinished ones."
+            },
+            {
+              "type": "infographic",
+              "id": "portfolio-structure",
+              "title": "The Portfolio Blueprint",
+              "caption": "Five sections, one story, in scroll order."
+            },
+            {
+              "type": "code",
+              "language": "html",
+              "caption": "Project card pattern — the heart of the portfolio",
+              "code": "<article class=\"project-card\">\n  <img src=\"images/restaurant-site.png\" alt=\"Screenshot of the Spice Garden restaurant website homepage\" />\n  <div class=\"card-body\">\n    <h3>Restaurant Website</h3>\n    <p>A responsive 5-page site with menu, gallery and table-booking form.\n       Built with semantic HTML, Flexbox/Grid and vanilla JS validation.</p>\n    <ul class=\"tags\"><li>HTML</li><li>CSS Grid</li><li>JavaScript</li></ul>\n    <div class=\"links\">\n      <a href=\"https://spice-garden-demo.netlify.app\">Live site</a>\n      <a href=\"https://github.com/username/restaurant-site\">Source code</a>\n    </div>\n  </div>\n</article>"
+            },
+            {
+              "type": "text",
+              "text": "Every project card should answer three questions: **what** is it, **how** was it built, and **where** can I see/verify it? Live link + source link are non-negotiable — reviewers click both. Describe your *specific contribution* on team projects honestly: \"implemented the menu filtering and form validation\" beats \"made a website\"."
+            },
+            {
+              "type": "heading",
+              "text": "The launch checklist"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Tested on phone, tablet and laptop — no horizontal scroll anywhere.",
+                "All images have meaningful alt text; all inputs have labels.",
+                "Keyboard-only pass: every link and button reachable, visible focus.",
+                "Live URL deployed (GitHub Pages / Vercel / Netlify) and tested on your phone.",
+                "README documents features, tech, and how to run it locally.",
+                "Contact links work: email, GitHub, LinkedIn (no dead ends)."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Honesty is a professional skill",
+              "text": "List only skills you can discuss in an interview, and describe your real role in group work. Evaluators and recruiters probe claims — accurate portfolios build trust; inflated ones destroy it."
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Plan audience + story before code; 3 strong projects > 8 weak ones.",
+                "Project cards = what + how + live link + source link.",
+                "Accessibility and responsiveness are portfolio requirements, not extras.",
+                "README + honest skill claims complete the professional package."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "The Odin Project — Building your portfolio",
+                  "url": "https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "react",
+      "number": 14,
+      "title": "Introduction to React",
+      "tagline": "The component library behind most modern interfaces — your next step after fundamentals.",
+      "difficulty": "Advanced",
+      "hours": 14,
+      "icon": "Atom",
+      "objectives": [
+        "Explain why component-based development scales",
+        "Write functional components and compose them into pages",
+        "Pass data down with props; manage local memory with state",
+        "Handle events and render lists with keys",
+        "Build and deploy a small React application"
+      ],
+      "prerequisites": [
+        "javascript",
+        "dom",
+        "deployment"
+      ],
+      "concepts": [
+        "Components",
+        "JSX",
+        "Props",
+        "State (useState)",
+        "Event handling",
+        "Conditional rendering",
+        "Lists & keys",
+        "Composition",
+        "Project structure",
+        "Build & deploy"
+      ],
+      "outcomes": [
+        "You can build a small multi-component React app, understand every line you write, and deploy it."
+      ],
+      "resources": [
+        {
+          "label": "React official docs — Learn",
+          "url": "https://react.dev/learn"
+        },
+        {
+          "label": "Vite — React project setup",
+          "url": "https://vite.dev/guide/"
+        }
+      ],
+      "assessmentIds": [
+        "quiz-react"
+      ],
+      "projectIds": [
+        "portfolio",
+        "startup-landing"
+      ],
+      "nextModule": "portfolio",
+      "lessons": [
+        {
+          "id": "re-1",
+          "title": "Components, JSX, Props & State",
+          "minutes": 45,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Prerequisite honesty: React is JavaScript-heavy. Complete the JavaScript and DOM modules first — components are *functions that return UI*, state is variables with memory, and if you cannot yet write a JS function or use array methods, React will feel like two subjects at once."
+            },
+            {
+              "type": "text",
+              "text": "**React** builds interfaces from **components** — small, reusable, self-contained pieces (a button, a card, a navbar) composed like building blocks into pages. When data changes, React updates only what needs updating. This model scales from student projects to Instagram and Netflix."
+            },
+            {
+              "type": "infographic",
+              "id": "react-tree",
+              "title": "The Component Tree",
+              "caption": "Apps are trees of components; data flows down through props."
+            },
+            {
+              "type": "code",
+              "language": "jsx",
+              "caption": "App.jsx — a first component tree",
+              "code": "function ProjectCard({ title, desc, live }) {\n  return (\n    <article className=\"project-card\">\n      <h3>{title}</h3>\n      <p>{desc}</p>\n      <a href={live}>Live site</a>\n    </article>\n  );\n}\n\nexport default function App() {\n  const projects = [\n    { title: \"Restaurant Site\", desc: \"Responsive 5-page site\", live: \"#\" },\n    { title: \"Event Portal\", desc: \"Registration + validation\", live: \"#\" },\n  ];\n  return (\n    <main>\n      <h1>My Projects</h1>\n      {projects.map((p) => (\n        <ProjectCard key={p.title} {...p} />\n      ))}\n    </main>\n  );\n}"
+            },
+            {
+              "type": "text",
+              "text": "**JSX** looks like HTML but compiles to JavaScript — note `className` (not class) and `{curly}` expressions for any dynamic value. **Props** are inputs passed from parent to child, read-only. The child renders from props; the parent owns the data."
+            },
+            {
+              "type": "infographic",
+              "id": "props-state",
+              "title": "Props vs State",
+              "caption": "Gifts you receive vs memory you own."
+            },
+            {
+              "type": "code",
+              "language": "jsx",
+              "code": "import { useState } from 'react';\n\nexport default function Counter() {\n  const [count, setCount] = useState(0);\n  return (\n    <div>\n      <p>You clicked {count} times</p>\n      <button onClick={() => setCount(count + 1)}>+1</button>\n    </div>\n  );\n}"
+            },
+            {
+              "type": "text",
+              "text": "**State** is the component's memory. `useState(0)` returns the current value and its setter; calling the setter re-renders the component with fresh values. Events look like DOM events but are props: `onClick`, `onChange`, `onSubmit`. React re-runs your function and patches the DOM efficiently — you never call querySelector yourself."
+            },
+            {
+              "type": "heading",
+              "text": "Lists, keys and conditional rendering"
+            },
+            {
+              "type": "code",
+              "language": "jsx",
+              "code": "{tasks.length === 0 ? (\n  <p className=\"empty\">No tasks yet — add your first one.</p>\n) : (\n  <ul>\n    {tasks.map((task) => (\n      <li key={task.id}>{task.title}</li>\n    ))}\n  </ul>\n)}"
+            },
+            {
+              "type": "text",
+              "text": "`key` gives each item a stable identity so React can update efficiently — use a unique id from your data, not the array index, whenever items can reorder. Conditional rendering is just JavaScript: ternaries and `&&` inside JSX."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Your React starter path",
+              "text": "Create a project with Vite (npm create vite@latest my-app -- --template react), explore src/App.jsx, build the counter above, then rebuild your portfolio hero as a component. Deploy with the exact skills from the Deployment module — Vite builds to dist/."
+            },
+            {
+              "type": "mistakes",
+              "items": [
+                {
+                  "wrong": "count = count + 1 (mutating state directly)",
+                  "right": "setCount(count + 1)",
+                  "why": "React only re-renders on setter calls; direct mutation changes nothing visible."
+                },
+                {
+                  "wrong": "key={index} on reorderable lists",
+                  "right": "key={task.id} (stable unique id)",
+                  "why": "Index keys confuse React's diffing when items move, causing wrong updates."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "points": [
+                "Components are functions returning JSX; pages are component trees.",
+                "Props flow down, read-only; state is owned local memory via useState.",
+                "Lists need stable keys; conditional rendering uses JS expressions.",
+                "Learn React only after solid JS + DOM; deploy it like any static build."
+              ]
+            },
+            {
+              "type": "references",
+              "links": [
+                {
+                  "label": "react.dev — Describing the UI",
+                  "url": "https://react.dev/learn/describing-the-ui"
+                },
+                {
+                  "label": "react.dev — State: a component's memory",
+                  "url": "https://react.dev/learn/state-a-components-memory"
+                }
+              ],
+              "reviewed": "2025-01"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

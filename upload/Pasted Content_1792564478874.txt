@@ -1,0 +1,1485 @@
+# MASTER PROJECT PROMPT
+## WDLE — Website Development Learning Ecosystem
+### A Complete, Interactive, Student-Centered Web Development Learning Platform
+
+Act as a senior full-stack developer, UI/UX designer, educational content architect, technical documentation specialist, accessibility consultant, and software project manager.
+
+Your task is to design and develop a complete, professional, dynamic, original, and production-quality educational web platform called:
+
+**WDLE — Website Development Learning Ecosystem**
+
+The project is being developed as an internship deliverable for the Department of Computer Science at Dev Sanskriti Vishwavidyalaya (DSVV).
+
+The platform must be suitable for academic demonstration, faculty evaluation, future student batches, and continuous departmental improvement.
+
+Do not create an ordinary static educational website, a generic template, or a collection of empty dashboard cards. Build a cohesive learning ecosystem that combines educational content, structured learning paths, practical exercises, project-based learning, reusable templates, assessments, technical references, and faculty-oriented educational resources.
+
+The finished platform should demonstrate the quality expected from a serious academic technology project.
+
+---
+
+# 1. PROJECT VISION
+
+Display the following vision prominently on the homepage:
+
+"Every student of the Department of Computer Science should be able to design, develop, and deploy a professional website."
+
+Mission:
+
+"To transform beginners into confident website developers through structured learning paths, practical projects, clear documentation, continuous practice, and guided deployment."
+
+The ecosystem must support students at three levels:
+
+- Beginner: Students with little or no prior programming experience.
+- Intermediate: Students who understand basic HTML, CSS, and JavaScript.
+- Advanced: Students ready to build complete websites, work with development tools, and explore modern frontend technologies.
+
+The platform must also serve faculty members by providing structured teaching resources, learning outcomes, assessments, project evaluation rubrics, and curriculum organization.
+
+## Core principles
+
+1. Learn by building.
+2. Explain concepts before introducing complexity.
+3. Provide working examples rather than theory alone.
+4. Encourage independent problem-solving.
+5. Use original, accurate, beginner-friendly documentation.
+6. Follow modern web development practices.
+7. Make learning accessible and inclusive.
+8. Help students progress from fundamentals to real-world projects.
+9. Make educational resources easy to maintain and update.
+10. Clearly distinguish completed features from future enhancements.
+
+---
+
+# 2. BRAND IDENTITY AND VISUAL DIRECTION
+
+Create a distinctive academic technology identity for WDLE.
+
+The website should feel like a premium combination of a modern developer learning platform, a technical documentation portal, and a university learning resource.
+
+Avoid copying the exact layouts or branding of existing educational websites.
+
+Use existing products only as general inspiration for usability, navigation, readability, and learning workflows.
+
+## Design direction
+
+Use a clean, contemporary interface with:
+
+- Deep navy or dark blue for trust and professionalism.
+- Electric blue or cyan for interactive elements.
+- White and soft neutral backgrounds for readable documentation.
+- Subtle gradients used sparingly.
+- Carefully designed cards with consistent spacing.
+- Rounded corners with restrained use.
+- Clear typography and strong visual hierarchy.
+- Small, purposeful animations.
+- Consistent icons.
+- Attractive illustrations and technical diagrams where appropriate.
+- Responsive layouts for desktop, tablet, and mobile.
+
+Use CSS variables or design tokens for colors, typography, spacing, shadows, borders, and radii.
+
+Create a consistent design system that can be updated without editing every component individually.
+
+Avoid:
+- Excessive gradients.
+- Too many glowing elements.
+- Unnecessary animations.
+- Oversized headings that waste space.
+- Repetitive card layouts on every page.
+- Fake statistics and fabricated student testimonials.
+- Generic AI-generated marketing language.
+- Unnecessary stock photographs.
+- Placeholder buttons and nonfunctional links.
+- Lorem ipsum text.
+- Empty sections pretending to be complete features.
+
+Use relevant web development illustrations, syntax-highlighted code blocks, flow diagrams, progress indicators, and educational visuals.
+
+The design should be visually impressive while remaining practical for students and teachers.
+
+---
+
+# 3. TECHNICAL ARCHITECTURE
+
+First inspect the existing project files, if any.
+
+If a working project already exists, preserve its useful code, configuration, and assets. Do not overwrite existing work blindly.
+
+If no suitable application exists, build the application using:
+
+- React.
+- Vite.
+- TypeScript where practical.
+- Tailwind CSS or a consistent CSS architecture.
+- React Router for navigation.
+- Lucide React or an equivalent consistent icon library.
+- A suitable syntax-highlighting library for code examples.
+- A reusable component architecture.
+
+Use stable, compatible dependencies.
+
+Choose an appropriate state-management approach without introducing unnecessary complexity.
+
+For the initial implementation, prioritize a reliable frontend experience that can run locally and be deployed as a static website.
+
+Organize educational content in structured data files or Markdown files rather than embedding large amounts of text inside UI components.
+
+Keep content, reusable components, page layouts, and application logic separate.
+
+Suggested structure:
+
+wdle/
+├── public/
+│   ├── assets/
+│   ├── illustrations/
+│   └── favicon.svg
+├── src/
+│   ├── app/
+│   ├── components/
+│   │   ├── layout/
+│   │   ├── navigation/
+│   │   ├── learning/
+│   │   ├── documentation/
+│   │   ├── projects/
+│   │   ├── assessments/
+│   │   └── common/
+│   ├── pages/
+│   │   ├── Home/
+│   │   ├── LearningPaths/
+│   │   ├── Curriculum/
+│   │   ├── Handbook/
+│   │   ├── Practice/
+│   │   ├── Projects/
+│   │   ├── Templates/
+│   │   ├── Deployment/
+│   │   ├── Resources/
+│   │   └── Faculty/
+│   ├── content/
+│   │   ├── curriculum/
+│   │   ├── lessons/
+│   │   ├── projects/
+│   │   ├── assessments/
+│   │   └── references/
+│   ├── hooks/
+│   ├── lib/
+│   ├── data/
+│   ├── styles/
+│   └── main.tsx
+├── docs/
+│   ├── project-overview.md
+│   ├── content-guidelines.md
+│   ├── architecture.md
+│   └── deployment-guide.md
+├── README.md
+├── package.json
+└── configuration files
+
+Adapt this structure when necessary, but maintain a clear separation of concerns.
+
+All primary routes must work.
+
+Avoid unnecessary backend infrastructure if a genuine frontend implementation can meet the requirement.
+
+If authentication, cloud synchronization, or online faculty management requires a backend, clearly identify that dependency instead of pretending it already exists.
+
+---
+
+# 4. HOMEPAGE — DESIGN A STRONG FIRST IMPRESSION
+
+Create a polished homepage that immediately explains what WDLE offers.
+
+## Section A: Navigation
+
+Create a responsive navigation bar with:
+
+- WDLE logo and wordmark.
+- Home.
+- Learning Paths.
+- Curriculum.
+- Handbook.
+- Practice.
+- Projects.
+- Templates.
+- Deployment.
+- Resources.
+- Faculty Resources.
+- Search.
+- Theme toggle, if implemented.
+- A prominent "Start Learning" button.
+
+Use a responsive mobile menu.
+
+Highlight the current route.
+
+The navigation must be functional and consistent across all pages.
+
+## Section B: Hero section
+
+Display the headline:
+
+"From First Line of Code to Your First Live Website."
+
+Supporting text:
+
+"A structured, hands-on learning ecosystem designed to help computer science students understand web development, build real projects, and publish professional websites with confidence."
+
+Primary CTA: "Start Learning"
+
+Secondary CTA: "Explore the Curriculum"
+
+Include an attractive original technical illustration showing the progression:
+
+Learn → Practice → Build → Deploy.
+
+Avoid relying on a large generic stock image.
+
+## Section C: Learning journey
+
+Present the learning progression visually:
+
+01. Understand the Web
+02. Structure with HTML
+03. Design with CSS
+04. Build Interactions with JavaScript
+05. Manage Code with Git and GitHub
+06. Deploy Your Website
+07. Explore React
+08. Build Your Portfolio
+
+Each step should link to its relevant learning section.
+
+## Section D: Explore the ecosystem
+
+Introduce these main areas:
+
+- Structured Learning Paths.
+- Complete Learning Handbook.
+- Daily Coding Practice.
+- Project-Based Learning.
+- Ready-to-Study Templates.
+- Git and GitHub Resources.
+- Website Deployment Guide.
+- Quick Reference Library.
+- Faculty Teaching Resources.
+
+Each card must have a clear purpose, description, and working destination.
+
+## Section E: Interactive learning progress
+
+Display learning progress using actual application state where possible.
+
+For a first-time visitor, provide a helpful introductory state rather than fabricated completion percentages.
+
+Allow users to mark lessons as completed.
+
+Persist progress locally using localStorage if no backend is configured.
+
+Clearly explain that locally stored progress belongs to the current browser and is not synchronized across devices.
+
+## Section F: Featured projects
+
+Show beginner, intermediate, and advanced projects with difficulty labels, estimated time, skills practiced, and links to full project guides.
+
+## Section G: Quick access resources
+
+Provide useful shortcuts to:
+
+- HTML Cheat Sheet.
+- CSS Quick Reference.
+- JavaScript Practice.
+- Git Command Reference.
+- Deployment Checklist.
+- Portfolio Starter Guide.
+
+## Section H: Final CTA and footer
+
+Invite students to begin their learning journey.
+
+Footer should contain:
+
+- WDLE identity.
+- Project mission.
+- Navigation links.
+- Resource links.
+- Departmental attribution.
+- Documentation version.
+- Feedback link or form if implemented.
+- Copyright notice with a configurable year.
+
+Do not invent official university approvals, institutional partnerships, or endorsements.
+
+---
+
+# 5. LEARNING PATHS AND CURRICULUM
+
+Create a fully functional curriculum explorer.
+
+Organize the curriculum into structured modules, from beginner to advanced.
+
+Required modules:
+
+1. Internet and Web Fundamentals.
+2. HTML5.
+3. CSS3.
+4. Responsive Web Design.
+5. CSS Flexbox.
+6. CSS Grid.
+7. JavaScript Fundamentals.
+8. DOM Manipulation.
+9. Forms and Validation.
+10. Git.
+11. GitHub.
+12. Website Deployment.
+13. Portfolio Development.
+14. Introduction to React.
+
+Additional useful modules may include accessibility, debugging, browser developer tools, semantic HTML, web performance, and basic security awareness.
+
+Do not replace any of the required modules with optional topics.
+
+## Each module must contain
+
+- Module title.
+- Short introduction.
+- Difficulty level.
+- Learning objectives.
+- Prerequisites.
+- Estimated learning hours.
+- Concepts covered.
+- Beginner-friendly explanations.
+- Practical exercises.
+- Expected outcomes.
+- Recommended resources.
+- Assessment questions.
+- Related projects.
+- Next recommended module.
+
+Use realistic estimates for the expected learning effort.
+
+Provide a structured curriculum table with fields such as:
+
+Module | Difficulty | Prerequisites | Estimated Hours | Practical Outcome | Resources
+
+Add filters for difficulty, topic, and learning status where practical.
+
+Allow users to open each module and access its lessons.
+
+## Learning sequence
+
+Use a logical prerequisite-based sequence.
+
+For example:
+
+Web Fundamentals
+→ HTML
+→ CSS
+→ Responsive Design
+→ Flexbox and Grid
+→ JavaScript
+→ DOM
+→ Forms and Validation
+→ Git and GitHub
+→ Deployment
+→ Portfolio Development
+→ Introduction to React
+
+Explain that Git and GitHub can be introduced early and practiced throughout the curriculum.
+
+Do not force students to complete unrelated topics in a rigid order when they can reasonably learn them in parallel.
+
+---
+
+# 6. COMPLETE LEARNING HANDBOOK
+
+Create a dedicated handbook area with a sidebar, readable lesson pages, a table of contents, search, previous/next lesson navigation, and progress tracking.
+
+The handbook must be useful to first-year students who have never built a website.
+
+For each major topic, provide:
+
+1. What the concept means.
+2. Why it is needed.
+3. How it works.
+4. Important terminology.
+5. Step-by-step instructions.
+6. A minimal working example.
+7. A realistic practical example.
+8. Expected output or explanation of the result.
+9. Common mistakes.
+10. Debugging guidance.
+11. Best practices.
+12. Accessibility considerations where relevant.
+13. Industry notes.
+14. Interview questions.
+15. Practice exercises.
+16. A short revision summary.
+17. Reliable references.
+
+## Required handbook content
+
+### Module 1: Internet and Web Fundamentals
+
+Cover:
+- What the Internet is.
+- What the World Wide Web is.
+- Websites and web applications.
+- Client-server architecture.
+- Browsers and web servers.
+- HTTP and HTTPS.
+- URLs and domains.
+- DNS fundamentals.
+- Frontend versus backend.
+- Static versus dynamic websites.
+- How a browser loads a webpage.
+- Introduction to hosting.
+
+Include a simple client-server diagram and a webpage-loading flowchart.
+
+### Module 2: HTML5
+
+Cover:
+- HTML document structure.
+- Elements, tags, and attributes.
+- Headings and paragraphs.
+- Links and images.
+- Lists.
+- Tables.
+- Semantic HTML.
+- Forms and form controls.
+- Audio and video.
+- Metadata and page titles.
+- Accessible labels and alternative text.
+- Common HTML errors.
+
+Include complete working HTML examples.
+
+### Module 3: CSS3
+
+Cover:
+- Ways to add CSS.
+- Selectors.
+- Colors and typography.
+- Backgrounds and borders.
+- The box model.
+- Margin and padding.
+- Display properties.
+- Positioning.
+- Units.
+- Specificity and inheritance.
+- Pseudo-classes.
+- Pseudo-elements.
+- CSS organization.
+- Maintainable styling.
+
+Use examples that students can understand and modify.
+
+### Module 4: Responsive Web Design
+
+Cover:
+- Responsive design principles.
+- Mobile-first design.
+- Viewport meta tag.
+- Relative units.
+- Media queries.
+- Flexible images.
+- Responsive navigation.
+- Responsive cards and grids.
+- Testing different viewport sizes.
+- Common layout problems.
+
+### Module 5: Flexbox and CSS Grid
+
+Explain the differences between Flexbox and Grid.
+
+Include:
+- Main axis and cross axis.
+- Alignment and distribution.
+- Wrapping.
+- Flexible items.
+- Grid rows and columns.
+- Gaps.
+- Responsive grids.
+- Practical navigation and card-layout examples.
+
+Include diagrams where they improve understanding.
+
+### Module 6: JavaScript Fundamentals
+
+Cover:
+- Variables.
+- Data types.
+- Operators.
+- Type conversion.
+- Conditions.
+- Loops.
+- Functions.
+- Scope.
+- Arrays.
+- Objects.
+- Basic error handling.
+- Browser JavaScript versus Node.js.
+- Equality operators.
+- Common mistakes.
+
+Use small, runnable examples and explain their output.
+
+### Module 7: DOM Manipulation
+
+Cover:
+- What the DOM is.
+- Selecting elements.
+- Reading and changing text.
+- Changing classes and styles.
+- Creating and removing elements.
+- Event listeners.
+- Click events.
+- Keyboard interactions.
+- Basic event handling.
+- Debugging in browser developer tools.
+
+### Module 8: Forms and Validation
+
+Cover:
+- Form structure.
+- Labels and inputs.
+- Required fields.
+- Email and telephone fields.
+- Input types.
+- Client-side validation.
+- Error messages.
+- Accessible feedback.
+- Form submission basics.
+- Why frontend validation is not a replacement for server-side validation.
+
+### Module 9: Git and GitHub
+
+Cover:
+- Version control concepts.
+- Git installation.
+- Git configuration.
+- Repositories.
+- Working directory, staging area, and commits.
+- Git status.
+- Git add.
+- Git commit.
+- Git log.
+- Branches.
+- Remote repositories.
+- GitHub account and repository setup.
+- Push and pull.
+- Clone.
+- Pull requests.
+- Merge conflicts.
+- .gitignore.
+- README files.
+- Safe workflows for beginners.
+
+### Module 10: Website Deployment
+
+Cover:
+- Local versus production websites.
+- Preparing a project for deployment.
+- Build commands.
+- GitHub Pages.
+- Vercel.
+- Netlify.
+- Environment variables.
+- Build errors.
+- Deployment verification.
+- Custom domains.
+- DNS basics.
+- HTTPS.
+- Updating a deployed website.
+- Basic troubleshooting.
+
+Use current official platform documentation for recommended resources. Explain that platform interfaces and free-tier policies can change.
+
+### Module 11: Portfolio Development
+
+Cover:
+- Portfolio planning.
+- Project selection.
+- Personal introduction.
+- About section.
+- Skills presentation.
+- Project cards.
+- Contact section.
+- Accessibility.
+- Responsive design.
+- Deployment.
+- README documentation.
+- Honest representation of skills and project contributions.
+
+### Module 12: Introduction to React
+
+Cover:
+- Why component-based development is useful.
+- React concepts and terminology.
+- Components.
+- JSX.
+- Props.
+- State.
+- Event handling.
+- Conditional rendering.
+- Lists and keys.
+- Basic forms.
+- Component composition.
+- Introduction to project structure.
+- Building and deploying a small React application.
+
+Clearly state that students should understand HTML, CSS, and JavaScript fundamentals before moving deeply into React.
+
+All code examples must be internally consistent and technically correct.
+
+Where a full example needs multiple files, show the filenames and complete code for each file.
+
+Use syntax highlighting and copy-code buttons.
+
+Add "Try It Yourself" activities where feasible.
+
+If a live code editor is implemented, ensure it actually runs in a safe, restricted environment. Otherwise, provide copyable code and local execution instructions rather than presenting a fake editor.
+
+---
+
+# 7. PROJECT-BASED LEARNING LAB
+
+Create a dedicated project library.
+
+Every project must have its own detailed project page.
+
+Each project page must include:
+
+- Project title.
+- Difficulty level.
+- Estimated completion time.
+- Objective.
+- Problem statement.
+- Learning outcomes.
+- Required technologies.
+- Features.
+- Prerequisites.
+- Suggested folder structure.
+- Step-by-step development plan.
+- Design guidance.
+- Starter code or template where appropriate.
+- Testing checklist.
+- Accessibility checklist.
+- Submission requirements.
+- Evaluation rubric.
+- Optional extension challenges.
+
+## Beginner projects
+
+1. Personal Introduction Page.
+2. Resume Website.
+3. Favorite Book or Movie Website.
+
+## Intermediate projects
+
+4. Restaurant Website.
+5. College Club Website.
+6. Event Registration Website.
+7. Product Landing Page.
+
+## Advanced projects
+
+8. Personal Portfolio.
+9. Business Website.
+10. NGO Website.
+11. Startup Landing Page.
+
+Do not omit any of these projects.
+
+Create progressively challenging requirements.
+
+For example, the Personal Introduction Page should focus on HTML structure and simple CSS, while the Personal Portfolio should include responsive layouts, JavaScript interactions where appropriate, deployment, and project documentation.
+
+## Evaluation rubric
+
+Use a transparent 100-point evaluation framework.
+
+Suggested criteria:
+
+- Functional correctness: 25 points.
+- HTML semantics and accessibility: 15 points.
+- CSS quality and visual design: 15 points.
+- Responsive behavior: 15 points.
+- Code organization and maintainability: 10 points.
+- Git and documentation: 10 points.
+- Presentation and explanation: 10 points.
+
+Allow project-specific modifications where appropriate.
+
+Show rubric criteria, maximum marks, and descriptions of what satisfactory work looks like.
+
+Do not assign grades automatically unless an actual grading mechanism is implemented.
+
+---
+
+# 8. INTERACTIVE PRACTICE SYSTEM
+
+Build a practice center with filters for:
+
+- HTML.
+- CSS.
+- JavaScript.
+- Git and GitHub.
+- Deployment.
+- General web fundamentals.
+
+Difficulty levels:
+
+- Beginner.
+- Intermediate.
+- Advanced.
+
+## Daily HTML tasks
+
+Include exercises such as:
+- Create a valid HTML document.
+- Add headings and paragraphs.
+- Create navigation links.
+- Add images with appropriate alt text.
+- Build a semantic page layout.
+- Create an accessible form.
+
+## Daily CSS challenges
+
+Include:
+- Typography styling.
+- Box model exercises.
+- Centering content.
+- Navigation bars.
+- Flexbox layouts.
+- Grid layouts.
+- Responsive cards.
+- Mobile navigation.
+- Responsive landing sections.
+
+## JavaScript exercises
+
+Include:
+- Variables and conditions.
+- Loops.
+- Functions.
+- Arrays and objects.
+- DOM selection.
+- Event listeners.
+- Form validation.
+- Interactive counters.
+- Simple to-do list logic.
+- Basic debugging exercises.
+
+## Weekly mini-projects
+
+Create a structured weekly practice plan.
+
+Each mini-project should have:
+- Objective.
+- Required features.
+- Hints.
+- Expected result.
+- Submission checklist.
+- Self-evaluation questions.
+
+## Practice interaction
+
+Implement, where feasible:
+
+- Mark exercise as completed.
+- Show hints.
+- Reveal sample solutions.
+- Run MCQs.
+- Track locally stored progress.
+- Display correct and incorrect answers.
+- Explain why an answer is correct.
+- Reset an exercise.
+- Filter by topic and difficulty.
+
+Do not reveal every answer before the student attempts a question.
+
+For coding exercises, provide a clear expected result and testing instructions.
+
+---
+
+# 9. ASSESSMENT CENTER
+
+Create an assessment section containing:
+
+- Topic-wise MCQs.
+- HTML practical assignments.
+- CSS challenges.
+- JavaScript exercises.
+- Git and GitHub questions.
+- Deployment assessments.
+- Weekly assessments.
+- Viva questions.
+- Final project evaluation.
+
+Each assessment should contain:
+
+- Title.
+- Learning objectives.
+- Topic.
+- Difficulty.
+- Instructions.
+- Questions or tasks.
+- Marks.
+- Time estimate.
+- Answer key or evaluation guidance.
+- Explanations where useful.
+
+Include a functional MCQ interface with:
+
+- Question navigation.
+- Answer selection.
+- Progress indication.
+- Score calculation.
+- Review of incorrect answers.
+- Explanations.
+- Restart option.
+
+Begin with a meaningful, curated collection of questions across the required modules.
+
+Avoid repetitive questions created merely to inflate the number of assessments.
+
+Keep the question bank organized so faculty members can update it later.
+
+Do not describe a locally calculated score as an officially recorded examination result.
+
+---
+
+# 10. REUSABLE TEMPLATES LIBRARY
+
+Create a template gallery containing:
+
+1. Portfolio Website.
+2. Resume Website.
+3. Event Website.
+4. Business Website.
+5. Startup Landing Page.
+6. College Society Website.
+7. Department Event Page.
+
+Each template must have:
+
+- Preview.
+- Purpose.
+- Difficulty.
+- Technology requirements.
+- Included features.
+- Folder structure.
+- Setup instructions.
+- Customization instructions.
+- Accessibility guidance.
+- Responsive design notes.
+- Deployment instructions.
+- License or reuse notes where applicable.
+
+Where feasible, provide actual downloadable starter files or code files.
+
+Do not display a download button unless a real downloadable resource exists.
+
+Ensure templates have meaningful content and are not merely identical layouts with different titles.
+
+Use realistic placeholder content for educational demonstration, clearly identified as replaceable.
+
+Provide a consistent way to add future templates.
+
+---
+
+# 11. DEPLOYMENT HANDBOOK
+
+Create a dedicated deployment learning area.
+
+Include complete beginner-friendly guides for:
+
+## Git Installation
+- Windows installation.
+- Basic verification.
+- Git configuration.
+
+## GitHub Account Setup
+- Creating an account.
+- Understanding repositories.
+- Creating a repository.
+- Understanding public and private repositories.
+
+## Git Commands
+Explain commands with examples:
+
+git --version
+git config --global user.name
+git config --global user.email
+git init
+git status
+git add
+git commit
+git log
+git branch
+git switch
+git remote -v
+git remote add origin
+git clone
+git pull
+git push
+
+Explain that commands must be used according to the project's current state. Do not instruct beginners to use destructive commands blindly.
+
+## GitHub Workflow
+- Initialize a project.
+- Create a repository.
+- Connect the local repository.
+- Commit changes.
+- Push changes.
+- Update existing projects.
+- Resolve common problems.
+- Handle merge conflicts safely.
+- Create a useful README.
+
+## GitHub Pages
+Provide steps for deploying suitable static websites.
+
+Explain repository settings, build configuration where applicable, relative asset paths, and common deployment errors.
+
+## Vercel
+Explain connecting a GitHub repository, framework detection, build settings, deployment verification, and automatic updates.
+
+## Netlify
+Explain repository-based deployment, build settings, publishing directories, and deployment verification.
+
+## Domain Basics
+Explain:
+- Domain names.
+- DNS.
+- Nameservers.
+- A records.
+- CNAME records.
+- HTTPS.
+- Custom domains.
+- Basic propagation troubleshooting.
+
+Clearly distinguish domain registration from website hosting.
+
+Use official documentation for platform-specific instructions.
+
+Do not invent exact dashboard controls when platform interfaces may have changed.
+
+---
+
+# 12. STUDENT RESOURCE HUB
+
+Create a searchable resource library.
+
+Include these sections:
+
+## Cheat Sheets
+- HTML Cheat Sheet.
+- CSS Cheat Sheet.
+- JavaScript Cheat Sheet.
+- Git Cheat Sheet.
+- Deployment Cheat Sheet.
+
+## Quick References
+- Common HTML tags.
+- Semantic HTML.
+- CSS selectors.
+- CSS properties.
+- Flexbox properties.
+- CSS Grid properties.
+- JavaScript array methods.
+- JavaScript string methods.
+- DOM methods.
+- Common browser events.
+- Form input types.
+- Git commands.
+- HTTP status code basics.
+
+## Keyboard Shortcuts
+Provide useful shortcuts for:
+- VS Code.
+- Browser developer tools.
+- Common editor operations.
+- Git-related workflows where relevant.
+
+Distinguish Windows/Linux shortcuts from macOS shortcuts.
+
+## Debugging Guide
+Explain how to investigate:
+- Missing styles.
+- Broken image paths.
+- JavaScript errors.
+- Console errors.
+- Responsive layout issues.
+- Incorrect relative paths.
+- Git conflicts.
+- Failed builds.
+- Deployment errors.
+- Broken links.
+
+Use a consistent troubleshooting format:
+
+Symptom → Likely Cause → How to Check → How to Fix.
+
+## VS Code Extensions
+
+Recommend suitable tools for:
+- HTML and CSS development.
+- JavaScript and TypeScript.
+- Formatting.
+- Accessibility checks.
+- Git integration.
+
+Explain what each extension does and when it is useful.
+
+Avoid recommending unnecessary extensions or claiming that a tool is mandatory when it is optional.
+
+## Useful Websites
+
+Organize trustworthy resources, including:
+
+- MDN Web Docs.
+- WHATWG HTML Standard.
+- W3C resources.
+- JavaScript.info.
+- Git documentation.
+- GitHub Docs.
+- React documentation.
+- Vercel documentation.
+- Netlify documentation.
+- web.dev.
+
+Use accurate official URLs and short descriptions.
+
+Check external links and avoid inventing resources.
+
+Prefer primary documentation over unverified blogs.
+
+---
+
+# 13. FACULTY TEACHING GUIDE
+
+Create a separate Faculty Resources section.
+
+This is important because WDLE must be usable by teachers as well as students.
+
+Include:
+
+## Curriculum Planning
+- Module sequence.
+- Suggested teaching hours.
+- Learning outcomes.
+- Prerequisite knowledge.
+- Practical activities.
+- Assessment checkpoints.
+
+## Teaching Plans
+
+For each module, provide a structured teaching plan containing:
+
+- Topic.
+- Learning objectives.
+- Suggested duration.
+- Teaching approach.
+- Demonstration ideas.
+- Classroom exercises.
+- Homework.
+- Assessment method.
+- Expected student outcomes.
+
+## Assessment Resources
+
+Include:
+- Topic-wise question banks.
+- Weekly assessment outlines.
+- Practical assignments.
+- Viva questions.
+- Project evaluation rubrics.
+- Feedback criteria.
+
+## Project Supervision
+
+Explain how faculty members can:
+- Assign projects.
+- Define minimum requirements.
+- Review source code.
+- Evaluate responsiveness.
+- Assess accessibility.
+- Check documentation.
+- Review deployment.
+- Provide constructive feedback.
+
+## Academic Integrity
+
+Promote:
+- Original work.
+- Proper attribution.
+- Responsible use of AI tools.
+- Understanding code before submitting it.
+- Accurate documentation of individual contributions.
+
+Provide guidance for faculty members to review student work fairly.
+
+Clearly distinguish suggested teaching materials from official university-approved curriculum.
+
+Do not invent official faculty names, approvals, academic policies, or institutional endorsements.
+
+---
+
+# 14. SEARCH, FILTERING, AND NAVIGATION
+
+Implement a consistent search experience.
+
+Users should be able to search for:
+
+- Lessons.
+- Curriculum modules.
+- Projects.
+- Exercises.
+- Cheat sheets.
+- Deployment guides.
+- Interview questions.
+- Faculty resources.
+
+Provide useful search results with content titles, categories, and navigation links.
+
+If a full-text search engine is not available, implement a lightweight client-side search across the available educational data.
+
+Search must return meaningful results rather than merely filtering visible homepage cards.
+
+Add breadcrumbs to deeply nested pages.
+
+Include useful empty states, loading states where applicable, and clear error messages.
+
+---
+
+# 15. STUDENT EXPERIENCE AND PROGRESS TRACKING
+
+Provide an optional student learning dashboard or progress area.
+
+Include:
+- Current learning path.
+- Completed modules.
+- Completed exercises.
+- Saved projects.
+- Recommended next lesson.
+- Learning streak, if genuinely tracked.
+- Skills practiced.
+- Revision reminders, if implemented.
+
+Use localStorage for a simple initial implementation.
+
+Include controls to reset local learning progress.
+
+Do not require login just to read educational content.
+
+If authentication is implemented, do not store plaintext passwords or create insecure homemade authentication.
+
+Clearly document limitations of local progress tracking.
+
+Make the application useful even when a user visits it for the first time.
+
+---
+
+# 16. CONTENT AUTHENTICITY AND ACADEMIC QUALITY
+
+This project is an original internship deliverable and may be reviewed by faculty members.
+
+Treat educational accuracy and content authenticity as high-priority requirements.
+
+Follow these rules:
+
+1. Write original explanations in clear, natural educational English.
+2. Avoid copying paragraphs from documentation websites.
+3. Use official references to verify technical facts.
+4. Provide source links at the end of relevant lessons.
+5. Attribute external diagrams, illustrations, and adapted material.
+6. Do not fabricate citations.
+7. Do not invent research findings or industry statistics.
+8. Do not claim that students were surveyed or that faculty approved the project unless evidence exists.
+9. Do not claim that every feature is complete when it is not.
+10. Do not use fake testimonials, fake reviews, or fabricated user counts.
+11. Keep code examples consistent and runnable.
+12. Explain why a concept matters instead of presenting definitions alone.
+13. Use beginner-friendly examples relevant to student life, college events, portfolios, small businesses, and educational websites.
+14. Clearly identify suggested curriculum content as proposed learning material rather than an officially approved syllabus.
+15. Keep the content maintainable for future batches.
+
+For every major lesson, provide relevant references and a last-reviewed field where practical.
+
+Add a content maintenance guide describing how future contributors can update lessons, references, and code examples.
+
+---
+
+# 17. ACCESSIBILITY, RESPONSIVENESS, AND PERFORMANCE
+
+Build the platform according to modern web standards.
+
+## Accessibility
+
+Include:
+- Semantic HTML.
+- Keyboard-accessible navigation.
+- Visible focus states.
+- Meaningful labels.
+- Accessible form errors.
+- Useful image alt text.
+- Appropriate color contrast.
+- Reduced-motion support.
+- Logical heading hierarchy.
+- Screen-reader-friendly interactive controls.
+
+## Responsive design
+
+Test layouts at:
+- Small mobile widths.
+- Standard mobile widths.
+- Tablet widths.
+- Laptop widths.
+- Large desktop widths.
+
+Avoid horizontal overflow.
+
+Make code blocks readable on mobile.
+
+Ensure navigation, sidebars, tables, quizzes, and project cards remain usable on smaller screens.
+
+## Performance
+
+- Optimize images.
+- Avoid unnecessary dependencies.
+- Use appropriate lazy loading.
+- Prevent avoidable rerenders where practical.
+- Keep components maintainable.
+- Avoid layout shifts.
+- Handle unavailable external assets gracefully.
+
+Do not compromise accessibility for decorative effects.
+
+---
+
+# 18. FUNCTIONALITY REQUIREMENTS
+
+The following are not optional visual suggestions. Implement the actual functionality wherever specified.
+
+- Navigation links must work.
+- Curriculum cards must open real module pages.
+- Lessons must contain educational content.
+- Search must return useful results.
+- Filters must work.
+- Code copy buttons must copy code.
+- Theme switching must work if displayed.
+- Progress controls must persist appropriately.
+- MCQs must evaluate answers.
+- Assessment results must be calculated correctly.
+- Practice completion must update state.
+- Resource links must point to relevant destinations.
+- Download buttons must provide actual files.
+- Forms must validate input and provide honest submission feedback.
+- Mobile navigation must open and close correctly.
+- Unknown routes must display a useful not-found page.
+- No major action should be represented by an inert button.
+- No page should be a blank placeholder.
+
+For features that need a backend, external credentials, or third-party services, explain the requirements and implement an honest frontend fallback where appropriate.
+
+Do not claim that a contact form sends messages unless a real submission service or backend is configured.
+
+---
+
+# 19. README AND DEVELOPER DOCUMENTATION
+
+Create a professional README.md containing:
+
+- Project title.
+- Project vision.
+- Problem statement.
+- Objectives.
+- Target users.
+- Main features.
+- Technology stack.
+- Architecture overview.
+- Folder structure.
+- Installation instructions.
+- Local development instructions.
+- Build instructions.
+- Deployment instructions.
+- Content contribution guidelines.
+- Project limitations.
+- Future enhancements.
+- Educational references.
+- License information where appropriate.
+
+Include commands such as:
+
+npm install
+npm run dev
+npm run build
+npm run preview
+
+Verify that these commands match the actual project configuration.
+
+Add a separate content-authoring guide explaining how to create and update modules, lessons, projects, assessments, and resources.
+
+Keep documentation understandable for future students who may maintain the repository.
+
+---
+
+# 20. QUALITY ASSURANCE
+
+Before declaring the project complete:
+
+1. Install dependencies successfully.
+2. Start the development server.
+3. Build the production application.
+4. Resolve TypeScript and build errors.
+5. Check all primary routes.
+6. Test navigation links.
+7. Test search and filters.
+8. Test quiz answer evaluation.
+9. Test progress persistence.
+10. Test copy-code controls.
+11. Test mobile navigation.
+12. Check for horizontal overflow.
+13. Verify external resource URLs where possible.
+14. Check that images load correctly.
+15. Review console errors.
+16. Review accessibility basics.
+17. Check that no major section is empty.
+18. Verify that the README reflects the actual application.
+19. Identify any remaining incomplete or backend-dependent features.
+20. Provide a clear summary of what was actually implemented and tested.
+
+Do not claim a test passed unless it was performed.
+
+If browser automation is available, use it to test the major user journeys.
+
+Prioritize fixing functional issues over adding decorative features.
+
+---
+
+# 21. DEVELOPMENT WORKFLOW
+
+Do not attempt to create a large, complex application as an unverified single-pass output.
+
+Work in structured phases.
+
+## Phase 1: Inspect and Plan
+
+- Inspect the existing files and environment.
+- Identify the current framework and project state.
+- Create a feature checklist.
+- Establish the design system.
+- Define routes and data structures.
+- Identify technical constraints.
+
+Preserve existing working code whenever possible.
+
+## Phase 2: Core Application
+
+Build:
+- Application shell.
+- Navigation.
+- Footer.
+- Homepage.
+- Routing.
+- Responsive design system.
+- Search foundation.
+
+Verify that the application runs.
+
+## Phase 3: Educational Content
+
+Implement:
+- Curriculum.
+- Learning paths.
+- Handbook.
+- Lesson pages.
+- References.
+- Learning progress.
+
+Ensure the pages contain real educational material.
+
+## Phase 4: Practice and Assessments
+
+Implement:
+- Practice center.
+- Daily tasks.
+- Coding exercises.
+- Weekly mini-projects.
+- MCQs.
+- Viva questions.
+- Assessment rubrics.
+
+Test interactions.
+
+## Phase 5: Projects and Templates
+
+Implement all required project guides and the seven template categories.
+
+Add useful starter files where feasible.
+
+## Phase 6: Deployment and Resources
+
+Implement:
+- Git and GitHub guide.
+- Deployment handbook.
+- Cheat sheets.
+- Quick references.
+- Debugging guide.
+- VS Code resources.
+
+## Phase 7: Faculty Resources
+
+Build the faculty teaching guide and evaluation resources.
+
+## Phase 8: Testing and Documentation
+
+Build the project, test critical flows, update the README, and document remaining limitations.
+
+At the end of each phase, summarize what was completed, what remains, and any blockers.
+
+Continue through the phases rather than stopping after producing a plan or homepage.
+
+If the context or available time becomes limited, prioritize a coherent, functioning educational platform with real content over a visually elaborate but incomplete interface.
+
+---
+
+# 22. FINAL ACCEPTANCE CRITERIA
+
+The final WDLE platform should satisfy these conditions:
+
+- It has a distinctive and professional visual identity.
+- It works on mobile, tablet, and desktop.
+- It contains all 14 required curriculum modules.
+- It provides meaningful beginner-friendly handbook content.
+- It includes all 11 specified project guides.
+- It contains a usable practice system.
+- It includes functioning assessments.
+- It provides all seven requested template categories.
+- It contains Git, GitHub, and deployment documentation.
+- It includes a searchable student resource hub.
+- It includes a separate faculty teaching guide.
+- It has working navigation and meaningful interactions.
+- It has a maintainable content architecture.
+- It includes a professional README.
+- It uses authentic technical references.
+- It avoids fabricated achievements and institutional claims.
+- It can be built and deployed using documented steps.
+- It is suitable for demonstrating the work of a Technical Writer Intern.
+- It can be maintained and expanded by future student batches.
+
+## Final instruction
+
+Begin by inspecting the existing project and presenting a concise implementation plan.
+
+Then implement the complete WDLE ecosystem in the existing project environment.
+
+Do not stop at a mockup, design proposal, homepage, or static collection of cards.
+
+Build the actual application, populate it with original educational content, verify its functionality, and document its setup and limitations.
+
+Make reasonable implementation decisions independently. Ask questions only when a decision is genuinely blocked by missing information.
+
+The result must feel like a real, thoughtfully engineered university learning platform created to help students learn, practice, build, and deploy websites—not merely a website advertising a learning platform.
